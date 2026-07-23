@@ -1,0 +1,50 @@
+---
+title: "analysis"
+output: github_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r}
+library(tidyverse)
+```
+
+```{r}
+dd_data <- read.csv("/Users/kenjinchang/github/dd-analysis/data/dd-data.csv") 
+dd_data 
+```
+
+```{r}
+dd_data %>% drop_na(effection_direction) %>%
+  filter(inclusion=="Yes") %>%
+  filter(condition!="Control") %>%
+  group_by(condition) %>%
+  summarise(sum(effection_direction),n())
+```
+
+```{r}
+dd_data %>% drop_na(effection_direction) %>%
+  filter(inclusion=="Yes") %>%
+  filter(condition!="Control") %>%
+  group_by(Ingredient_foodgroup) %>%
+  summarise(sum(effection_direction),n())
+```
+
+```{r}
+dd_data %>% drop_na(effection_direction) %>%
+  filter(inclusion=="Yes") %>%
+  filter(condition!="Control") %>%
+  group_by(Global_yes_no) %>%
+  summarise(sum(effection_direction),n())
+```
+
+```{r}
+dd_data %>% drop_na(effection_direction) %>%
+  filter(inclusion=="Yes") %>%
+  filter(condition!="Control") %>%
+  group_by(Swap_type) %>%
+  summarise(sum(effection_direction),n())
+```
+
