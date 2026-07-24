@@ -17,34 +17,41 @@ dd_data
 ```
 
 ```{r}
-dd_data %>% drop_na(effection_direction) %>%
+dd_data %>% drop_na(effect_direction) %>%
   filter(inclusion=="Yes") %>%
   filter(condition!="Control") %>%
   group_by(condition) %>%
-  summarise(sum(effection_direction),n())
+  summarise(sum(effect_direction),n())
 ```
 
 ```{r}
-dd_data %>% drop_na(effection_direction) %>%
+dd_data %>% drop_na(effect_direction) %>%
   filter(inclusion=="Yes") %>%
   filter(condition!="Control") %>%
-  group_by(Ingredient_foodgroup) %>%
-  summarise(sum(effection_direction),n())
+  group_by(ingredient_cat) %>%
+  summarise(sum(effect_direction),n())
 ```
 
 ```{r}
-dd_data %>% drop_na(effection_direction) %>%
+dd_data %>% drop_na(effect_direction) %>%
   filter(inclusion=="Yes") %>%
   filter(condition!="Control") %>%
-  group_by(Global_yes_no) %>%
-  summarise(sum(effection_direction),n())
+  group_by(global_cuisine) %>%
+  summarise(sum(effect_direction),n())
 ```
 
 ```{r}
-dd_data %>% drop_na(effection_direction) %>%
+dd_data %>% drop_na(effect_direction) %>%
   filter(inclusion=="Yes") %>%
   filter(condition!="Control") %>%
-  group_by(Swap_type) %>%
-  summarise(sum(effection_direction),n())
+  group_by(substitution_method) %>%
+  summarise(sum(effect_direction),n())
+```
+
+```{r}
+dd_data %>% drop_na(effect_direction) %>%
+  filter(inclusion=="Yes") %>%
+  filter(condition!="Control") %>%
+  arrange(desc(relative_change_diners_served))
 ```
 

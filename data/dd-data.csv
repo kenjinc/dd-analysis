@@ -1,259 +1,259 @@
-﻿site,control_dish,intervention_dish,Swap_type,Global_yes_no,Ingredient_foodgroup,inclusion,condition_cat,condition,diner_count,servings_prepped,servings_served,prop_prepped_served,prop_diners_served,relative_change_diners_served,effection_direction
-Michigan,Sauce Pesto,Sauce Watercress Pesto,Plant Swap,No,Vegetable,No,Single,Control,1407,480,480,100.00%,34.12%,32.34%,1
-Michigan,Sauce Pesto,Sauce Watercress Pesto,Plant Swap,No,Vegetable,Yes,Single,Substitution,1400,192,176,91.67%,12.57%,-51.23%,0
-Michigan,Sauce Pesto,Sauce Watercress Pesto,Plant Swap,No,Vegetable,Yes,Single,Chef Recommendation,1420,320,320,100.00%,22.54%,-12.58%,0
-Michigan,Sauce Pesto,Sauce Watercress Pesto,Plant Swap,No,Vegetable,No,Single,Control,1386,240,240,100.00%,17.32%,-32.83%,0
-Michigan,Sauce Pesto,Sauce Watercress Pesto,Plant Swap,No,Vegetable,Yes,Single,Ingredient Card,1082,384,236,61.46%,21.81%,-15.39%,0
-Michigan,Sauce Pesto,Sauce Watercress Pesto,Plant Swap,No,Vegetable,Yes,Aggregate,Control,2793,720,720,100.00%,25.78%,0.00%,0
-Michigan,Rice Pilaf,Salad Quinoa,Plant Swap,No,Grain,No,Single,Control,1407,320,320,100.00%,22.74%,-11.77%,0
-Michigan,Rice Pilaf,Salad Quinoa,Plant Swap,No,Grain,Yes,Single,Substitution,1400,320,320,100.00%,22.86%,-11.33%,0
-Michigan,Rice Pilaf,Salad Quinoa,Plant Swap,No,Grain,Yes,Single,Chef Recommendation,1082,657,365,55.56%,33.73%,30.86%,1
-Michigan,Rice Pilaf,Salad Quinoa,Plant Swap,No,Grain,No,Single,Control,1386,400,400,100.00%,28.86%,11.95%,1
-Michigan,Rice Pilaf,Salad Quinoa,Plant Swap,No,Grain,Yes,Single,Ingredient Card,1420,480,480,100.00%,33.80%,31.13%,1
-Michigan,Rice Pilaf,Salad Quinoa,Plant Swap,No,Grain,Yes,Aggregate,Control,2793,720,720,100.00%,25.78%,0.00%,0
-Michigan,Rice Lemon Parsley,Rice Wild Pilaf,Plant Swap,No,Grain,No,Single,Control,1324,500,340,68.00%,25.68%,-26.58%,0
-Michigan,Rice Lemon Parsley,Rice Wild Pilaf,Plant Swap,No,Grain,Yes,Single,Substitution,1452,720,560,77.78%,38.57%,10.27%,1
-Michigan,Rice Lemon Parsley,Rice Wild Pilaf,Plant Swap,No,Grain,Yes,Single,Chef Recommendation,1326,480,480,100.00%,36.20%,3.50%,1
-Michigan,Rice Lemon Parsley,Rice Wild Pilaf,Plant Swap,No,Grain,No,Single,Control,1598,682,682,100.00%,42.68%,22.02%,1
-Michigan,Rice Lemon Parsley,Rice Wild Pilaf,Plant Swap,No,Grain,Yes,Single,Ingredient Card,1351,426,386,90.61%,28.57%,-18.31%,0
-Michigan,Rice Lemon Parsley,Rice Wild Pilaf,Plant Swap,No,Grain,Yes,Aggregate,Control,2922,1182,1022,86.46%,34.98%,0.00%,0
-Michigan,Gravy Mushroom,Gravy Maitake Mushroom,Plant Swap,No,Mushroom,No,Single,Control,1324,512,512,100.00%,38.67%,35.81%,1
-Michigan,Gravy Mushroom,Gravy Maitake Mushroom,Plant Swap,No,Mushroom,Yes,Single,Substitution,1452,600,600,100.00%,41.32%,45.12%,1
-Michigan,Gravy Mushroom,Gravy Maitake Mushroom,Plant Swap,No,Mushroom,Yes,Single,Chef Recommendation,1326,384,192,50.00%,14.48%,-49.15%,0
-Michigan,Gravy Mushroom,Gravy Maitake Mushroom,Plant Swap,No,Mushroom,No,Single,Control,1598,320,320,100.00%,20.03%,-29.67%,0
-Michigan,Gravy Mushroom,Gravy Maitake Mushroom,Plant Swap,No,Mushroom,Yes,Single,Ingredient Card,1351,576,247,42.88%,18.28%,-35.79%,0
-Michigan,Gravy Mushroom,Gravy Maitake Mushroom,Plant Swap,No,Mushroom,Yes,Aggregate,Control,2922,832,832,100.00%,28.47%,0.00%,0
-Michigan,Slaw Sesame Ginger,Slaw Ginger Sesame Jicama,Addition,Yes,Vegetable,No,Single,Control,1416,853,853,100.00%,60.24%,47.71%,1
-Michigan,Slaw Sesame Ginger,Slaw Ginger Sesame Jicama,Addition,Yes,Vegetable,Yes,Single,Substitution,1462,400,400,100.00%,27.36%,-32.91%,0
-Michigan,Slaw Sesame Ginger,Slaw Ginger Sesame Jicama,Addition,Yes,Vegetable,Yes,Single,Chef Recommendation,1312,960,800,83.33%,60.98%,49.51%,1
-Michigan,Slaw Sesame Ginger,Slaw Ginger Sesame Jicama,Addition,Yes,Vegetable,No,Single,Control,1394,293,293,100.00%,21.02%,-48.46%,0
-Michigan,Slaw Sesame Ginger,Slaw Ginger Sesame Jicama,Addition,Yes,Vegetable,Yes,Single,Ingredient Card,1284,480,240,50.00%,18.69%,-54.17%,0
-Michigan,Slaw Sesame Ginger,Slaw Ginger Sesame Jicama,Addition,Yes,Vegetable,Yes,Aggregate,Control,2810,1146,1146,100.00%,40.78%,0.00%,0
-Michigan,Rice Medium Grain,SF Quinoa,Plant Swap,No,Grain,No,Single,Control,1416,960,850,88.54%,60.03%,13.21%,1
-Michigan,Rice Medium Grain,SF Quinoa,Plant Swap,No,Grain,Yes,Single,Substitution,1462,720,720,100.00%,49.25%,-7.12%,0
-Michigan,Rice Medium Grain,SF Quinoa,Plant Swap,No,Grain,Yes,Single,Chef Recommendation,1312,800,640,80.00%,48.78%,-8.00%,0
-Michigan,Rice Medium Grain,SF Quinoa,Plant Swap,No,Grain,No,Single,Control,1394,640,640,100.00%,45.91%,-13.42%,0
-Michigan,Rice Medium Grain,SF Quinoa,Plant Swap,No,Grain,Yes,Single,Ingredient Card,1284,640,560,87.50%,43.61%,-17.75%,0
-Michigan,Rice Medium Grain,SF Quinoa,Plant Swap,No,Grain,Yes,Aggregate,Control,2810,1600,1490,93.13%,53.02%,0.00%,0
-Michigan,Sauce Chimichurri,Sauce Chimichurri Watercress,Addition,No,Vegetable,No,Single,Control,967,480,480,100.00%,49.64%,28.44%,1
-Michigan,Sauce Chimichurri,Sauce Chimichurri Watercress,Addition,No,Vegetable,Yes,Single,Substitution,920,192,192,100.00%,20.87%,-46.00%,0
-Michigan,Sauce Chimichurri,Sauce Chimichurri Watercress,Addition,No,Vegetable,Yes,Single,Chef Recommendation,606,512,384,75.00%,63.37%,63.96%,1
-Michigan,Sauce Chimichurri,Sauce Chimichurri Watercress,Addition,No,Vegetable,No,Single,Control,896,320,240,75.00%,26.79%,-30.69%,0
-Michigan,Sauce Chimichurri,Sauce Chimichurri Watercress,Addition,No,Vegetable,Yes,Single,Ingredient Card,847,160,160,100.00%,18.89%,-51.12%,0
-Michigan,Sauce Chimichurri,Sauce Chimichurri Watercress,Addition,No,Vegetable,Yes,Aggregate,Control,1863,800,720,90.00%,38.65%,0.00%,0
-Michigan,Cilantro Lime Slaw,Slaw Cilantro Lime Jicama,Addition,No,Vegetable,No,Single,Control,967,480,480,100.00%,49.64%,54.13%,1
-Michigan,Cilantro Lime Slaw,Slaw Cilantro Lime Jicama,Addition,No,Vegetable,Yes,Single,Substitution,920,360,360,100.00%,39.13%,21.50%,1
-Michigan,Cilantro Lime Slaw,Slaw Cilantro Lime Jicama,Addition,No,Vegetable,Yes,Single,Chef Recommendation,606,320,320,100.00%,52.81%,63.96%,1
-Michigan,Cilantro Lime Slaw,Slaw Cilantro Lime Jicama,Addition,No,Vegetable,No,Single,Control,896,240,120,50.00%,13.39%,-58.42%,0
-Michigan,Cilantro Lime Slaw,Slaw Cilantro Lime Jicama,Addition,No,Vegetable,Yes,Single,Ingredient Card,847,480,360,75.00%,42.50%,31.97%,1
-Michigan,Cilantro Lime Slaw,Slaw Cilantro Lime Jicama,Addition,No,Vegetable,Yes,Aggregate,Control,1863,720,600,83.33%,32.21%,0.00%,0
-Michigan,Fajita Shrimp,Fajita Filling Shrimp Mushroom,Blended,Yes,Mushroom,No,Single,Control,1407,1000,1000,100.00%,71.07%,4.48%,1
-Michigan,Fajita Shrimp,Fajita Filling Shrimp Mushroom,Blended,Yes,Mushroom,Yes,Single,Substitution,1400,640,480,75.00%,34.29%,-49.60%,0
-Michigan,Fajita Shrimp,Fajita Filling Shrimp Mushroom,Blended,Yes,Mushroom,Yes,Single,Chef Recommendation,1420,680,340,50.00%,23.94%,-64.80%,0
-Michigan,Fajita Shrimp,Fajita Filling Shrimp Mushroom,Blended,Yes,Mushroom,No,Single,Control,1386,900,900,100.00%,64.94%,-4.55%,0
-Michigan,Fajita Shrimp,Fajita Filling Shrimp Mushroom,Blended,Yes,Mushroom,Yes,Single,Ingredient Card,1082,938,938,100.00%,86.69%,27.44%,1
-Michigan,Fajita Shrimp,Fajita Filling Shrimp Mushroom,Blended,Yes,Mushroom,Yes,Aggregate,Control,2793,1900,1900,100.00%,68.03%,0.00%,0
-Michigan,Rice White Lime Cilantro,Quinoa Cilantro Lime,Plant Swap,Yes,Grain,No,Single,Control,1407,800,680,85.00%,48.33%,-9.59%,0
-Michigan,Rice White Lime Cilantro,Quinoa Cilantro Lime,Plant Swap,Yes,Grain,Yes,Single,Substitution,1400,373,267,71.58%,19.07%,-64.32%,0
-Michigan,Rice White Lime Cilantro,Quinoa Cilantro Lime,Plant Swap,Yes,Grain,Yes,Single,Chef Recommendation,1420,533,320,60.04%,22.54%,-57.84%,0
-Michigan,Rice White Lime Cilantro,Quinoa Cilantro Lime,Plant Swap,Yes,Grain,No,Single,Control,1386,853,813,95.31%,58.66%,9.73%,1
-Michigan,Rice White Lime Cilantro,Quinoa Cilantro Lime,Plant Swap,Yes,Grain,Yes,Single,Ingredient Card,1082,477,477,100.00%,44.09%,-17.53%,0
-Michigan,Rice White Lime Cilantro,Quinoa Cilantro Lime,Plant Swap,Yes,Grain,Yes,Aggregate,Control,2793,1653,1493,90.32%,53.46%,0.00%,0
-Michigan,Beef Cubes Taco Shredded BU,Taco Beef Black Bean,Blended,Yes,Legume,No,Single,Control,1324,960,800,83.33%,60.42%,10.35%,1
-Michigan,Beef Cubes Taco Shredded BU,Taco Beef Black Bean,Blended,Yes,Legume,Yes,Single,Substitution,1452,800,560,70.00%,38.57%,-29.57%,0
-Michigan,Beef Cubes Taco Shredded BU,Taco Beef Black Bean,Blended,Yes,Legume,Yes,Single,Chef Recommendation,1326,1200,640,53.33%,48.27%,-11.86%,0
-Michigan,Beef Cubes Taco Shredded BU,Taco Beef Black Bean,Blended,Yes,Legume,No,Single,Control,1598,1120,800,71.43%,50.06%,-8.57%,0
-Michigan,Beef Cubes Taco Shredded BU,Taco Beef Black Bean,Blended,Yes,Legume,Yes,Single,Ingredient Card,1351,800,640,80.00%,47.37%,-13.49%,0
-Michigan,Beef Cubes Taco Shredded BU,Taco Beef Black Bean,Blended,Yes,Legume,Yes,Aggregate,Control,2922,2080,1600,76.92%,54.76%,0.00%,0
-Michigan,Rice Mexican Salsa,Quinoa Mexican Salsa,Plant Swap,Yes,Grain,No,Single,Control,1324,640,480,75.00%,36.25%,-17.24%,0
-Michigan,Rice Mexican Salsa,Quinoa Mexican Salsa,Plant Swap,Yes,Grain,Yes,Single,Substitution,1452,400,229,57.25%,15.77%,-64.00%,0
-Michigan,Rice Mexican Salsa,Quinoa Mexican Salsa,Plant Swap,Yes,Grain,Yes,Single,Chef Recommendation,1326,400,400,100.00%,30.17%,-31.14%,0
-Michigan,Rice Mexican Salsa,Quinoa Mexican Salsa,Plant Swap,Yes,Grain,No,Single,Control,1598,960,800,83.33%,50.06%,14.28%,1
-Michigan,Rice Mexican Salsa,Quinoa Mexican Salsa,Plant Swap,Yes,Grain,Yes,Single,Ingredient Card,1351,320,320,100.00%,23.69%,-45.93%,0
-Michigan,Rice Mexican Salsa,Quinoa Mexican Salsa,Plant Swap,Yes,Grain,Yes,Aggregate,Control,2922,1600,1280,80.00%,43.81%,0.00%,0
-Michigan,Penne Baked W/ Meatballs,Penne W/ Meatballs Rice Wild,Blended,No,Grain,No,Single,Control,1416,1000,800,80.00%,56.50%,4.45%,1
-Michigan,Penne Baked W/ Meatballs,Penne W/ Meatballs Rice Wild,Blended,No,Grain,Yes,Single,Substitution,1462,880,640,72.73%,43.78%,-19.07%,0
-Michigan,Penne Baked W/ Meatballs,Penne W/ Meatballs Rice Wild,Blended,No,Grain,Yes,Single,Chef Recommendation,1312,800,704,88.00%,53.66%,-0.80%,0
-Michigan,Penne Baked W/ Meatballs,Penne W/ Meatballs Rice Wild,Blended,No,Grain,No,Single,Control,1394,720,720,100.00%,51.65%,-4.52%,0
-Michigan,Penne Baked W/ Meatballs,Penne W/ Meatballs Rice Wild,Blended,No,Grain,Yes,Single,Ingredient Card,1284,800,674,84.25%,52.49%,-2.96%,0
-Michigan,Penne Baked W/ Meatballs,Penne W/ Meatballs Rice Wild,Blended,No,Grain,Yes,Aggregate,Control,2810,1720,1520,88.37%,54.09%,0.00%,0
-Michigan,Chicken Thigh Tikka Masala,Masala Chicken & Adzuki Bean,Addition,Yes,Legume,No,Single,Control,1332,840,480,57.14%,36.04%,-21.11%,0
-Michigan,Chicken Thigh Tikka Masala,Masala Chicken & Adzuki Bean,Addition,Yes,Legume,Yes,Single,Substitution,1248,900,563,62.56%,45.11%,-1.24%,0
-Michigan,Chicken Thigh Tikka Masala,Masala Chicken & Adzuki Bean,Addition,Yes,Legume,Yes,Single,Chef Recommendation,1147,600,400,66.67%,34.87%,-23.65%,0
-Michigan,Chicken Thigh Tikka Masala,Masala Chicken & Adzuki Bean,Addition,Yes,Legume,No,Single,Control,1236,693,693,100.00%,56.07%,22.75%,1
-Michigan,Chicken Thigh Tikka Masala,Masala Chicken & Adzuki Bean,Addition,Yes,Legume,Yes,Single,Ingredient Card,1246,600,450,75.00%,36.12%,-20.93%,0
-Michigan,Chicken Thigh Tikka Masala,Masala Chicken & Adzuki Bean,Addition,Yes,Legume,Yes,Aggregate,Control,2568,1533,1173,76.52%,45.68%,0.00%,0
-Michigan,Chicken Thigh Gyro Meat,Gyro Meat Chicken & Mushroom,Blended,Yes,Mushroom,No,Single,Control,967,768,512,66.67%,52.95%,-4.88%,0
-Michigan,Chicken Thigh Gyro Meat,Gyro Meat Chicken & Mushroom,Blended,Yes,Mushroom,Yes,Single,Substitution,920,700,583,83.29%,63.37%,13.85%,1
-Michigan,Chicken Thigh Gyro Meat,Gyro Meat Chicken & Mushroom,Blended,Yes,Mushroom,Yes,Single,Chef Recommendation,606,500,200,40.00%,33.00%,-40.71%,0
-Michigan,Chicken Thigh Gyro Meat,Gyro Meat Chicken & Mushroom,Blended,Yes,Mushroom,No,Single,Control,896,700,525,75.00%,58.59%,5.27%,1
-Michigan,Chicken Thigh Gyro Meat,Gyro Meat Chicken & Mushroom,Blended,Yes,Mushroom,Yes,Single,Ingredient Card,847,640,275,42.97%,32.47%,-41.67%,0
-Michigan,Chicken Thigh Gyro Meat,Gyro Meat Chicken & Mushroom,Blended,Yes,Mushroom,Yes,Aggregate,Control,1863,1468,1037,70.64%,55.66%,0.00%,0
-Michigan,Salad Tabbouleh,Salad Tabbouleh Quinoa,Addition,Yes,Grain,No,Single,Control,967,320,320,100.00%,33.09%,18.56%,1
-Michigan,Salad Tabbouleh,Salad Tabbouleh Quinoa,Addition,Yes,Grain,Yes,Single,Substitution,920,600,600,100.00%,65.22%,133.65%,1
-Michigan,Salad Tabbouleh,Salad Tabbouleh Quinoa,Addition,Yes,Grain,Yes,Single,Chef Recommendation,606,250,125,50.00%,20.63%,-26.10%,0
-Michigan,Salad Tabbouleh,Salad Tabbouleh Quinoa,Addition,Yes,Grain,No,Single,Control,896,250,200,80.00%,22.32%,-20.03%,0
-Michigan,Salad Tabbouleh,Salad Tabbouleh Quinoa,Addition,Yes,Grain,Yes,Single,Ingredient Card,847,205,205,100.00%,24.20%,-13.29%,0
-Michigan,Salad Tabbouleh,Salad Tabbouleh Quinoa,Addition,Yes,Grain,Yes,Aggregate,Control,1863,570,520,91.23%,27.91%,0.00%,0
+﻿site,control_dish,intervention_dish,substitution_method,global_cuisine,ingredient_cat,inclusion,condition_cat,condition,diner_count,servings_prepped,servings_served,prop_prepped_served,prop_diners_served,relative_change_diners_served,effect_direction
+Michigan,Sauce Pesto,Sauce Watercress Pesto,Plant Swap,No,Vegetable,No,Single,Control,1407,480,480,1.0000,0.3412,0.3234,1
+Michigan,Sauce Pesto,Sauce Watercress Pesto,Plant Swap,No,Vegetable,Yes,Single,Substitution,1400,192,176,0.9167,0.1257,-0.5123,0
+Michigan,Sauce Pesto,Sauce Watercress Pesto,Plant Swap,No,Vegetable,Yes,Single,Chef Recommendation,1420,320,320,1.0000,0.2254,-0.1258,0
+Michigan,Sauce Pesto,Sauce Watercress Pesto,Plant Swap,No,Vegetable,No,Single,Control,1386,240,240,1.0000,0.1732,-0.3283,0
+Michigan,Sauce Pesto,Sauce Watercress Pesto,Plant Swap,No,Vegetable,Yes,Single,Ingredient Card,1082,384,236,0.6146,0.2181,-0.1539,0
+Michigan,Sauce Pesto,Sauce Watercress Pesto,Plant Swap,No,Vegetable,Yes,Aggregate,Control,2793,720,720,1.0000,0.2578,0.0000,0
+Michigan,Rice Pilaf,Salad Quinoa,Plant Swap,No,Grain,No,Single,Control,1407,320,320,1.0000,0.2274,-0.1177,0
+Michigan,Rice Pilaf,Salad Quinoa,Plant Swap,No,Grain,Yes,Single,Substitution,1400,320,320,1.0000,0.2286,-0.1133,0
+Michigan,Rice Pilaf,Salad Quinoa,Plant Swap,No,Grain,Yes,Single,Chef Recommendation,1082,657,365,0.5556,0.3373,0.3086,1
+Michigan,Rice Pilaf,Salad Quinoa,Plant Swap,No,Grain,No,Single,Control,1386,400,400,1.0000,0.2886,0.1195,1
+Michigan,Rice Pilaf,Salad Quinoa,Plant Swap,No,Grain,Yes,Single,Ingredient Card,1420,480,480,1.0000,0.3380,0.3113,1
+Michigan,Rice Pilaf,Salad Quinoa,Plant Swap,No,Grain,Yes,Aggregate,Control,2793,720,720,1.0000,0.2578,0.0000,0
+Michigan,Rice Lemon Parsley,Rice Wild Pilaf,Plant Swap,No,Grain,No,Single,Control,1324,500,340,0.6800,0.2568,-0.2658,0
+Michigan,Rice Lemon Parsley,Rice Wild Pilaf,Plant Swap,No,Grain,Yes,Single,Substitution,1452,720,560,0.7778,0.3857,0.1027,1
+Michigan,Rice Lemon Parsley,Rice Wild Pilaf,Plant Swap,No,Grain,Yes,Single,Chef Recommendation,1326,480,480,1.0000,0.3620,0.0350,1
+Michigan,Rice Lemon Parsley,Rice Wild Pilaf,Plant Swap,No,Grain,No,Single,Control,1598,682,682,1.0000,0.4268,0.2202,1
+Michigan,Rice Lemon Parsley,Rice Wild Pilaf,Plant Swap,No,Grain,Yes,Single,Ingredient Card,1351,426,386,0.9061,0.2857,-0.1831,0
+Michigan,Rice Lemon Parsley,Rice Wild Pilaf,Plant Swap,No,Grain,Yes,Aggregate,Control,2922,1182,1022,0.8646,0.3498,0.0000,0
+Michigan,Gravy Mushroom,Gravy Maitake Mushroom,Plant Swap,No,Mushroom,No,Single,Control,1324,512,512,1.0000,0.3867,0.3581,1
+Michigan,Gravy Mushroom,Gravy Maitake Mushroom,Plant Swap,No,Mushroom,Yes,Single,Substitution,1452,600,600,1.0000,0.4132,0.4512,1
+Michigan,Gravy Mushroom,Gravy Maitake Mushroom,Plant Swap,No,Mushroom,Yes,Single,Chef Recommendation,1326,384,192,0.5000,0.1448,-0.4915,0
+Michigan,Gravy Mushroom,Gravy Maitake Mushroom,Plant Swap,No,Mushroom,No,Single,Control,1598,320,320,1.0000,0.2003,-0.2967,0
+Michigan,Gravy Mushroom,Gravy Maitake Mushroom,Plant Swap,No,Mushroom,Yes,Single,Ingredient Card,1351,576,247,0.4288,0.1828,-0.3579,0
+Michigan,Gravy Mushroom,Gravy Maitake Mushroom,Plant Swap,No,Mushroom,Yes,Aggregate,Control,2922,832,832,1.0000,0.2847,0.0000,0
+Michigan,Slaw Sesame Ginger,Slaw Ginger Sesame Jicama,Addition,Yes,Vegetable,No,Single,Control,1416,853,853,1.0000,0.6024,0.4771,1
+Michigan,Slaw Sesame Ginger,Slaw Ginger Sesame Jicama,Addition,Yes,Vegetable,Yes,Single,Substitution,1462,400,400,1.0000,0.2736,-0.3291,0
+Michigan,Slaw Sesame Ginger,Slaw Ginger Sesame Jicama,Addition,Yes,Vegetable,Yes,Single,Chef Recommendation,1312,960,800,0.8333,0.6098,0.4951,1
+Michigan,Slaw Sesame Ginger,Slaw Ginger Sesame Jicama,Addition,Yes,Vegetable,No,Single,Control,1394,293,293,1.0000,0.2102,-0.4846,0
+Michigan,Slaw Sesame Ginger,Slaw Ginger Sesame Jicama,Addition,Yes,Vegetable,Yes,Single,Ingredient Card,1284,480,240,0.5000,0.1869,-0.5417,0
+Michigan,Slaw Sesame Ginger,Slaw Ginger Sesame Jicama,Addition,Yes,Vegetable,Yes,Aggregate,Control,2810,1146,1146,1.0000,0.4078,0.0000,0
+Michigan,Rice Medium Grain,SF Quinoa,Plant Swap,No,Grain,No,Single,Control,1416,960,850,0.8854,0.6003,0.1321,1
+Michigan,Rice Medium Grain,SF Quinoa,Plant Swap,No,Grain,Yes,Single,Substitution,1462,720,720,1.0000,0.4925,-0.0712,0
+Michigan,Rice Medium Grain,SF Quinoa,Plant Swap,No,Grain,Yes,Single,Chef Recommendation,1312,800,640,0.8000,0.4878,-0.0800,0
+Michigan,Rice Medium Grain,SF Quinoa,Plant Swap,No,Grain,No,Single,Control,1394,640,640,1.0000,0.4591,-0.1342,0
+Michigan,Rice Medium Grain,SF Quinoa,Plant Swap,No,Grain,Yes,Single,Ingredient Card,1284,640,560,0.8750,0.4361,-0.1775,0
+Michigan,Rice Medium Grain,SF Quinoa,Plant Swap,No,Grain,Yes,Aggregate,Control,2810,1600,1490,0.9313,0.5302,0.0000,0
+Michigan,Sauce Chimichurri,Sauce Chimichurri Watercress,Addition,No,Vegetable,No,Single,Control,967,480,480,1.0000,0.4964,0.2844,1
+Michigan,Sauce Chimichurri,Sauce Chimichurri Watercress,Addition,No,Vegetable,Yes,Single,Substitution,920,192,192,1.0000,0.2087,-0.4600,0
+Michigan,Sauce Chimichurri,Sauce Chimichurri Watercress,Addition,No,Vegetable,Yes,Single,Chef Recommendation,606,512,384,0.7500,0.6337,0.6396,1
+Michigan,Sauce Chimichurri,Sauce Chimichurri Watercress,Addition,No,Vegetable,No,Single,Control,896,320,240,0.7500,0.2679,-0.3069,0
+Michigan,Sauce Chimichurri,Sauce Chimichurri Watercress,Addition,No,Vegetable,Yes,Single,Ingredient Card,847,160,160,1.0000,0.1889,-0.5112,0
+Michigan,Sauce Chimichurri,Sauce Chimichurri Watercress,Addition,No,Vegetable,Yes,Aggregate,Control,1863,800,720,0.9000,0.3865,0.0000,0
+Michigan,Cilantro Lime Slaw,Slaw Cilantro Lime Jicama,Addition,No,Vegetable,No,Single,Control,967,480,480,1.0000,0.4964,0.5413,1
+Michigan,Cilantro Lime Slaw,Slaw Cilantro Lime Jicama,Addition,No,Vegetable,Yes,Single,Substitution,920,360,360,1.0000,0.3913,0.2150,1
+Michigan,Cilantro Lime Slaw,Slaw Cilantro Lime Jicama,Addition,No,Vegetable,Yes,Single,Chef Recommendation,606,320,320,1.0000,0.5281,0.6396,1
+Michigan,Cilantro Lime Slaw,Slaw Cilantro Lime Jicama,Addition,No,Vegetable,No,Single,Control,896,240,120,0.5000,0.1339,-0.5842,0
+Michigan,Cilantro Lime Slaw,Slaw Cilantro Lime Jicama,Addition,No,Vegetable,Yes,Single,Ingredient Card,847,480,360,0.7500,0.4250,0.3197,1
+Michigan,Cilantro Lime Slaw,Slaw Cilantro Lime Jicama,Addition,No,Vegetable,Yes,Aggregate,Control,1863,720,600,0.8333,0.3221,0.0000,0
+Michigan,Fajita Shrimp,Fajita Filling Shrimp Mushroom,Blended,Yes,Mushroom,No,Single,Control,1407,1000,1000,1.0000,0.7107,0.0448,1
+Michigan,Fajita Shrimp,Fajita Filling Shrimp Mushroom,Blended,Yes,Mushroom,Yes,Single,Substitution,1400,640,480,0.7500,0.3429,-0.4960,0
+Michigan,Fajita Shrimp,Fajita Filling Shrimp Mushroom,Blended,Yes,Mushroom,Yes,Single,Chef Recommendation,1420,680,340,0.5000,0.2394,-0.6480,0
+Michigan,Fajita Shrimp,Fajita Filling Shrimp Mushroom,Blended,Yes,Mushroom,No,Single,Control,1386,900,900,1.0000,0.6494,-0.0455,0
+Michigan,Fajita Shrimp,Fajita Filling Shrimp Mushroom,Blended,Yes,Mushroom,Yes,Single,Ingredient Card,1082,938,938,1.0000,0.8669,0.2744,1
+Michigan,Fajita Shrimp,Fajita Filling Shrimp Mushroom,Blended,Yes,Mushroom,Yes,Aggregate,Control,2793,1900,1900,1.0000,0.6803,0.0000,0
+Michigan,Rice White Lime Cilantro,Quinoa Cilantro Lime,Plant Swap,Yes,Grain,No,Single,Control,1407,800,680,0.8500,0.4833,-0.0959,0
+Michigan,Rice White Lime Cilantro,Quinoa Cilantro Lime,Plant Swap,Yes,Grain,Yes,Single,Substitution,1400,373,267,0.7158,0.1907,-0.6432,0
+Michigan,Rice White Lime Cilantro,Quinoa Cilantro Lime,Plant Swap,Yes,Grain,Yes,Single,Chef Recommendation,1420,533,320,0.6004,0.2254,-0.5784,0
+Michigan,Rice White Lime Cilantro,Quinoa Cilantro Lime,Plant Swap,Yes,Grain,No,Single,Control,1386,853,813,0.9531,0.5866,0.0973,1
+Michigan,Rice White Lime Cilantro,Quinoa Cilantro Lime,Plant Swap,Yes,Grain,Yes,Single,Ingredient Card,1082,477,477,1.0000,0.4409,-0.1753,0
+Michigan,Rice White Lime Cilantro,Quinoa Cilantro Lime,Plant Swap,Yes,Grain,Yes,Aggregate,Control,2793,1653,1493,0.9032,0.5346,0.0000,0
+Michigan,Beef Cubes Taco Shredded BU,Taco Beef Black Bean,Blended,Yes,Legume,No,Single,Control,1324,960,800,0.8333,0.6042,0.1035,1
+Michigan,Beef Cubes Taco Shredded BU,Taco Beef Black Bean,Blended,Yes,Legume,Yes,Single,Substitution,1452,800,560,0.7000,0.3857,-0.2957,0
+Michigan,Beef Cubes Taco Shredded BU,Taco Beef Black Bean,Blended,Yes,Legume,Yes,Single,Chef Recommendation,1326,1200,640,0.5333,0.4827,-0.1186,0
+Michigan,Beef Cubes Taco Shredded BU,Taco Beef Black Bean,Blended,Yes,Legume,No,Single,Control,1598,1120,800,0.7143,0.5006,-0.0857,0
+Michigan,Beef Cubes Taco Shredded BU,Taco Beef Black Bean,Blended,Yes,Legume,Yes,Single,Ingredient Card,1351,800,640,0.8000,0.4737,-0.1349,0
+Michigan,Beef Cubes Taco Shredded BU,Taco Beef Black Bean,Blended,Yes,Legume,Yes,Aggregate,Control,2922,2080,1600,0.7692,0.5476,0.0000,0
+Michigan,Rice Mexican Salsa,Quinoa Mexican Salsa,Plant Swap,Yes,Grain,No,Single,Control,1324,640,480,0.7500,0.3625,-0.1724,0
+Michigan,Rice Mexican Salsa,Quinoa Mexican Salsa,Plant Swap,Yes,Grain,Yes,Single,Substitution,1452,400,229,0.5725,0.1577,-0.6400,0
+Michigan,Rice Mexican Salsa,Quinoa Mexican Salsa,Plant Swap,Yes,Grain,Yes,Single,Chef Recommendation,1326,400,400,1.0000,0.3017,-0.3114,0
+Michigan,Rice Mexican Salsa,Quinoa Mexican Salsa,Plant Swap,Yes,Grain,No,Single,Control,1598,960,800,0.8333,0.5006,0.1428,1
+Michigan,Rice Mexican Salsa,Quinoa Mexican Salsa,Plant Swap,Yes,Grain,Yes,Single,Ingredient Card,1351,320,320,1.0000,0.2369,-0.4593,0
+Michigan,Rice Mexican Salsa,Quinoa Mexican Salsa,Plant Swap,Yes,Grain,Yes,Aggregate,Control,2922,1600,1280,0.8000,0.4381,0.0000,0
+Michigan,Penne Baked W/ Meatballs,Penne W/ Meatballs Rice Wild,Blended,No,Grain,No,Single,Control,1416,1000,800,0.8000,0.5650,0.0445,1
+Michigan,Penne Baked W/ Meatballs,Penne W/ Meatballs Rice Wild,Blended,No,Grain,Yes,Single,Substitution,1462,880,640,0.7273,0.4378,-0.1907,0
+Michigan,Penne Baked W/ Meatballs,Penne W/ Meatballs Rice Wild,Blended,No,Grain,Yes,Single,Chef Recommendation,1312,800,704,0.8800,0.5366,-0.0080,0
+Michigan,Penne Baked W/ Meatballs,Penne W/ Meatballs Rice Wild,Blended,No,Grain,No,Single,Control,1394,720,720,1.0000,0.5165,-0.0452,0
+Michigan,Penne Baked W/ Meatballs,Penne W/ Meatballs Rice Wild,Blended,No,Grain,Yes,Single,Ingredient Card,1284,800,674,0.8425,0.5249,-0.0296,0
+Michigan,Penne Baked W/ Meatballs,Penne W/ Meatballs Rice Wild,Blended,No,Grain,Yes,Aggregate,Control,2810,1720,1520,0.8837,0.5409,0.0000,0
+Michigan,Chicken Thigh Tikka Masala,Masala Chicken & Adzuki Bean,Addition,Yes,Legume,No,Single,Control,1332,840,480,0.5714,0.3604,-0.2111,0
+Michigan,Chicken Thigh Tikka Masala,Masala Chicken & Adzuki Bean,Addition,Yes,Legume,Yes,Single,Substitution,1248,900,563,0.6256,0.4511,-0.0124,0
+Michigan,Chicken Thigh Tikka Masala,Masala Chicken & Adzuki Bean,Addition,Yes,Legume,Yes,Single,Chef Recommendation,1147,600,400,0.6667,0.3487,-0.2365,0
+Michigan,Chicken Thigh Tikka Masala,Masala Chicken & Adzuki Bean,Addition,Yes,Legume,No,Single,Control,1236,693,693,1.0000,0.5607,0.2275,1
+Michigan,Chicken Thigh Tikka Masala,Masala Chicken & Adzuki Bean,Addition,Yes,Legume,Yes,Single,Ingredient Card,1246,600,450,0.7500,0.3612,-0.2093,0
+Michigan,Chicken Thigh Tikka Masala,Masala Chicken & Adzuki Bean,Addition,Yes,Legume,Yes,Aggregate,Control,2568,1533,1173,0.7652,0.4568,0.0000,0
+Michigan,Chicken Thigh Gyro Meat,Gyro Meat Chicken & Mushroom,Blended,Yes,Mushroom,No,Single,Control,967,768,512,0.6667,0.5295,-0.0488,0
+Michigan,Chicken Thigh Gyro Meat,Gyro Meat Chicken & Mushroom,Blended,Yes,Mushroom,Yes,Single,Substitution,920,700,583,0.8329,0.6337,0.1385,1
+Michigan,Chicken Thigh Gyro Meat,Gyro Meat Chicken & Mushroom,Blended,Yes,Mushroom,Yes,Single,Chef Recommendation,606,500,200,0.4000,0.3300,-0.4071,0
+Michigan,Chicken Thigh Gyro Meat,Gyro Meat Chicken & Mushroom,Blended,Yes,Mushroom,No,Single,Control,896,700,525,0.7500,0.5859,0.0527,1
+Michigan,Chicken Thigh Gyro Meat,Gyro Meat Chicken & Mushroom,Blended,Yes,Mushroom,Yes,Single,Ingredient Card,847,640,275,0.4297,0.3247,-0.4167,0
+Michigan,Chicken Thigh Gyro Meat,Gyro Meat Chicken & Mushroom,Blended,Yes,Mushroom,Yes,Aggregate,Control,1863,1468,1037,0.7064,0.5566,0.0000,0
+Michigan,Salad Tabbouleh,Salad Tabbouleh Quinoa,Addition,Yes,Grain,No,Single,Control,967,320,320,1.0000,0.3309,0.1856,1
+Michigan,Salad Tabbouleh,Salad Tabbouleh Quinoa,Addition,Yes,Grain,Yes,Single,Substitution,920,600,600,1.0000,0.6522,1.3365,1
+Michigan,Salad Tabbouleh,Salad Tabbouleh Quinoa,Addition,Yes,Grain,Yes,Single,Chef Recommendation,606,250,125,0.5000,0.2063,-0.2610,0
+Michigan,Salad Tabbouleh,Salad Tabbouleh Quinoa,Addition,Yes,Grain,No,Single,Control,896,250,200,0.8000,0.2232,-0.2003,0
+Michigan,Salad Tabbouleh,Salad Tabbouleh Quinoa,Addition,Yes,Grain,Yes,Single,Ingredient Card,847,205,205,1.0000,0.2420,-0.1329,0
+Michigan,Salad Tabbouleh,Salad Tabbouleh Quinoa,Addition,Yes,Grain,Yes,Aggregate,Control,1863,570,520,0.9123,0.2791,0.0000,0
 Maryland,Mojo Cuban Roast Pork,Mojo Cuban Miatake Mushroom Roast Pork,Blended,No,Mushroom,No,Single,Ingredient Card,NA,NA,NA,NA,NA,NA,NA
-Maryland,Mojo Cuban Roast Pork,Mojo Cuban Miatake Mushroom Roast Pork,Blended,No,Mushroom,Yes,Single,Substitution,4397,NA,47.6,NA,1.08%,-13.47%,0
-Maryland,Mojo Cuban Roast Pork,Mojo Cuban Miatake Mushroom Roast Pork,Blended,No,Mushroom,No,Single,Control,3996,NA,69.3,NA,1.73%,38.62%,1
-Maryland,Mojo Cuban Roast Pork,Mojo Cuban Miatake Mushroom Roast Pork,Blended,No,Mushroom,Yes,Single,Chef Recommendation,4105,NA,43.86,NA,1.07%,-14.60%,0
-Maryland,Mojo Cuban Roast Pork,Mojo Cuban Miatake Mushroom Roast Pork,Blended,No,Mushroom,No,Single,Control,4057,NA,31.45,NA,0.78%,-38.04%,0
-Maryland,Mojo Cuban Roast Pork,Mojo Cuban Miatake Mushroom Roast Pork,Blended,No,Mushroom,No,Single,Ingredient Card,4109,NA,38.45,NA,0.94%,-25.20%,0
-Maryland,Mojo Cuban Roast Pork,Mojo Cuban Miatake Mushroom Roast Pork,Blended,No,Mushroom,No,Single,Ingredient Card,4117,NA,62,NA,1.51%,20.37%,1
-Maryland,Mojo Cuban Roast Pork,Mojo Cuban Miatake Mushroom Roast Pork,Blended,No,Mushroom,Yes,Aggregate,Ingredient Card,8226,NA,100.45,NA,1.22%,-2.39%,0
-Maryland,Mojo Cuban Roast Pork,Mojo Cuban Miatake Mushroom Roast Pork,Blended,No,Mushroom,Yes,Aggregate,Control,8053,NA,100.75,NA,1.25%,0.00%,0
+Maryland,Mojo Cuban Roast Pork,Mojo Cuban Miatake Mushroom Roast Pork,Blended,No,Mushroom,Yes,Single,Substitution,4397,NA,47.6,NA,0.0108,-0.1347,0
+Maryland,Mojo Cuban Roast Pork,Mojo Cuban Miatake Mushroom Roast Pork,Blended,No,Mushroom,No,Single,Control,3996,NA,69.3,NA,0.0173,0.3862,1
+Maryland,Mojo Cuban Roast Pork,Mojo Cuban Miatake Mushroom Roast Pork,Blended,No,Mushroom,Yes,Single,Chef Recommendation,4105,NA,43.86,NA,0.0107,-0.1460,0
+Maryland,Mojo Cuban Roast Pork,Mojo Cuban Miatake Mushroom Roast Pork,Blended,No,Mushroom,No,Single,Control,4057,NA,31.45,NA,0.0078,-0.3804,0
+Maryland,Mojo Cuban Roast Pork,Mojo Cuban Miatake Mushroom Roast Pork,Blended,No,Mushroom,No,Single,Ingredient Card,4109,NA,38.45,NA,0.0094,-0.2520,0
+Maryland,Mojo Cuban Roast Pork,Mojo Cuban Miatake Mushroom Roast Pork,Blended,No,Mushroom,No,Single,Ingredient Card,4117,NA,62,NA,0.0151,0.2037,1
+Maryland,Mojo Cuban Roast Pork,Mojo Cuban Miatake Mushroom Roast Pork,Blended,No,Mushroom,Yes,Aggregate,Ingredient Card,8226,NA,100.45,NA,0.0122,-0.0239,0
+Maryland,Mojo Cuban Roast Pork,Mojo Cuban Miatake Mushroom Roast Pork,Blended,No,Mushroom,Yes,Aggregate,Control,8053,NA,100.75,NA,0.0125,0.0000,0
 Maryland,Chicken Fajita Casserole,Black Bean Chicken Fajita Casserole,Addition,Yes,Legume,No,Single,Ingredient Card,NA,NA,NA,NA,NA,NA,NA
-Maryland,Chicken Fajita Casserole,Black Bean Chicken Fajita Casserole,Addition,Yes,Legume,Yes,Single,Substitution,4397,NA,44.4,NA,1.01%,84.81%,1
-Maryland,Chicken Fajita Casserole,Black Bean Chicken Fajita Casserole,Addition,Yes,Legume,No,Single,Control,3996,NA,19.5,NA,0.49%,-10.69%,0
-Maryland,Chicken Fajita Casserole,Black Bean Chicken Fajita Casserole,Addition,Yes,Legume,Yes,Single,Chef Recommendation,4105,NA,30,NA,0.73%,33.76%,1
-Maryland,Chicken Fajita Casserole,Black Bean Chicken Fajita Casserole,Addition,Yes,Legume,No,Single,Control,4057,NA,24.5,NA,0.60%,10.53%,1
-Maryland,Chicken Fajita Casserole,Black Bean Chicken Fajita Casserole,Addition,Yes,Legume,No,Single,Ingredient Card,4109,NA,21,NA,0.51%,-6.46%,0
-Maryland,Chicken Fajita Casserole,Black Bean Chicken Fajita Casserole,Addition,Yes,Legume,No,Single,Ingredient Card,4117,NA,34,NA,0.83%,51.15%,1
-Maryland,Chicken Fajita Casserole,Black Bean Chicken Fajita Casserole,Addition,Yes,Legume,Yes,Aggregate,Ingredient Card,8226,NA,55,NA,0.67%,22.37%,1
-Maryland,Chicken Fajita Casserole,Black Bean Chicken Fajita Casserole,Addition,Yes,Legume,Yes,Aggregate,Control,8053,NA,44,NA,0.55%,0.00%,0
-Maryland,Chorizo Sausage,Lentil Tomato and Chorizo Sausage,Blended,no,Legume,No,Single,Ingredient Card,3457,NA,25.25,NA,0.73%,-28.51%,0
-Maryland,Chorizo Sausage,Lentil Tomato and Chorizo Sausage,Blended,,Legume,Yes,Single,Substitution,3807,NA,11.2,NA,0.29%,-71.20%,0
-Maryland,Chorizo Sausage,Lentil Tomato and Chorizo Sausage,Blended,,Legume,No,Single,Control,3617,NA,26.8,NA,0.74%,-27.48%,0
-Maryland,Chorizo Sausage,Lentil Tomato and Chorizo Sausage,Blended,,Legume,Yes,Single,Chef Recommendation,3867,NA,29.2,NA,0.76%,-26.09%,0
-Maryland,Chorizo Sausage,Lentil Tomato and Chorizo Sausage,Blended,,Legume,No,Single,Control,3954,NA,50.55,NA,1.28%,25.13%,1
-Maryland,Chorizo Sausage,Lentil Tomato and Chorizo Sausage,Blended,,Legume,No,Single,Ingredient Card,3881,NA,40.6,NA,1.05%,2.39%,1
-Maryland,Chorizo Sausage,Lentil Tomato and Chorizo Sausage,Blended,,Legume,No,Single,Ingredient Card,3979,NA,20.45,NA,0.51%,-49.69%,0
-Maryland,Chorizo Sausage,Lentil Tomato and Chorizo Sausage,Blended,,Legume,Yes,Aggregate,Ingredient Card,11317,NA,86.3,NA,0.76%,-25.36%,0
-Maryland,Chorizo Sausage,Lentil Tomato and Chorizo Sausage,Blended,,Legume,Yes,Aggregate,Control,7571,NA,77.35,NA,1.02%,0.00%,0
-Maryland,Southwest Enchilada Bake,Southwest Quinoa Chicken Enchilada Bake,Addition,Yes,Grain,No,Single,Ingredient Card,3457,NA,50.05,NA,1.45%,498.97%,1
-Maryland,Southwest Enchilada Bake,Southwest Quinoa Chicken Enchilada Bake,Addition,Yes,Grain,Yes,Single,Substitution,3807,NA,18.6,NA,0.49%,102.13%,1
-Maryland,Southwest Enchilada Bake,Southwest Quinoa Chicken Enchilada Bake,Addition,Yes,Grain,No,Single,Control,3617,NA,5.65,NA,0.16%,-35.37%,0
-Maryland,Southwest Enchilada Bake,Southwest Quinoa Chicken Enchilada Bake,Addition,Yes,Grain,Yes,Single,Chef Recommendation,3867,NA,19.95,NA,0.52%,113.44%,1
-Maryland,Southwest Enchilada Bake,Southwest Quinoa Chicken Enchilada Bake,Addition,Yes,Grain,No,Single,Control,3954,NA,12.65,NA,0.32%,32.36%,1
-Maryland,Southwest Enchilada Bake,Southwest Quinoa Chicken Enchilada Bake,Addition,Yes,Grain,No,Single,Ingredient Card,3881,NA,30.15,NA,0.78%,221.40%,1
-Maryland,Southwest Enchilada Bake,Southwest Quinoa Chicken Enchilada Bake,Addition,Yes,Grain,No,Single,Ingredient Card,3979,NA,18.4,NA,0.46%,91.31%,1
-Maryland,Southwest Enchilada Bake,Southwest Quinoa Chicken Enchilada Bake,Addition,Yes,Grain,Yes,Aggregate,Ingredient Card,11317,NA,98.6,NA,0.87%,260.45%,1
-Maryland,Southwest Enchilada Bake,Southwest Quinoa Chicken Enchilada Bake,Addition,Yes,Grain,Yes,Aggregate,Control,7571,NA,18.3,NA,0.24%,0.00%,0
-Maryland,Ground Beef Taco Meat,Black Bean Pepper Beef Taco Meat,Blended,Yes,Legume,No,Single,Ingredient Card,3524,NA,53.55,NA,1.52%,-55.45%,0
-Maryland,Ground Beef Taco Meat,Black Bean Pepper Beef Taco Meat,Blended,Yes,Legume,Yes,Single,Substitution,4483,NA,104.35,NA,2.33%,-31.76%,0
-Maryland,Ground Beef Taco Meat,Black Bean Pepper Beef Taco Meat,Blended,Yes,Legume,No,Single,Control,3975,NA,207,NA,5.21%,52.68%,1
-Maryland,Ground Beef Taco Meat,Black Bean Pepper Beef Taco Meat,Blended,Yes,Legume,Yes,Single,Chef Recommendation,4162,NA,211.75,NA,5.09%,49.16%,1
-Maryland,Ground Beef Taco Meat,Black Bean Pepper Beef Taco Meat,Blended,Yes,Legume,No,Single,Control,4372,NA,77.7,NA,1.78%,-47.89%,0
-Maryland,Ground Beef Taco Meat,Black Bean Pepper Beef Taco Meat,Blended,Yes,Legume,No,Single,Ingredient Card,4111,NA,88,NA,2.14%,-37.24%,0
+Maryland,Chicken Fajita Casserole,Black Bean Chicken Fajita Casserole,Addition,Yes,Legume,Yes,Single,Substitution,4397,NA,44.4,NA,0.0101,0.8481,1
+Maryland,Chicken Fajita Casserole,Black Bean Chicken Fajita Casserole,Addition,Yes,Legume,No,Single,Control,3996,NA,19.5,NA,0.0049,-0.1069,0
+Maryland,Chicken Fajita Casserole,Black Bean Chicken Fajita Casserole,Addition,Yes,Legume,Yes,Single,Chef Recommendation,4105,NA,30,NA,0.0073,0.3376,1
+Maryland,Chicken Fajita Casserole,Black Bean Chicken Fajita Casserole,Addition,Yes,Legume,No,Single,Control,4057,NA,24.5,NA,0.0060,0.1053,1
+Maryland,Chicken Fajita Casserole,Black Bean Chicken Fajita Casserole,Addition,Yes,Legume,No,Single,Ingredient Card,4109,NA,21,NA,0.0051,-0.0646,0
+Maryland,Chicken Fajita Casserole,Black Bean Chicken Fajita Casserole,Addition,Yes,Legume,No,Single,Ingredient Card,4117,NA,34,NA,0.0083,0.5115,1
+Maryland,Chicken Fajita Casserole,Black Bean Chicken Fajita Casserole,Addition,Yes,Legume,Yes,Aggregate,Ingredient Card,8226,NA,55,NA,0.0067,0.2237,1
+Maryland,Chicken Fajita Casserole,Black Bean Chicken Fajita Casserole,Addition,Yes,Legume,Yes,Aggregate,Control,8053,NA,44,NA,0.0055,0.0000,0
+Maryland,Chorizo Sausage,Lentil Tomato and Chorizo Sausage,Blended,no,Legume,No,Single,Ingredient Card,3457,NA,25.25,NA,0.0073,-0.2851,0
+Maryland,Chorizo Sausage,Lentil Tomato and Chorizo Sausage,Blended,,Legume,Yes,Single,Substitution,3807,NA,11.2,NA,0.0029,-0.7120,0
+Maryland,Chorizo Sausage,Lentil Tomato and Chorizo Sausage,Blended,,Legume,No,Single,Control,3617,NA,26.8,NA,0.0074,-0.2748,0
+Maryland,Chorizo Sausage,Lentil Tomato and Chorizo Sausage,Blended,,Legume,Yes,Single,Chef Recommendation,3867,NA,29.2,NA,0.0076,-0.2609,0
+Maryland,Chorizo Sausage,Lentil Tomato and Chorizo Sausage,Blended,,Legume,No,Single,Control,3954,NA,50.55,NA,0.0128,0.2513,1
+Maryland,Chorizo Sausage,Lentil Tomato and Chorizo Sausage,Blended,,Legume,No,Single,Ingredient Card,3881,NA,40.6,NA,0.0105,0.0239,1
+Maryland,Chorizo Sausage,Lentil Tomato and Chorizo Sausage,Blended,,Legume,No,Single,Ingredient Card,3979,NA,20.45,NA,0.0051,-0.4969,0
+Maryland,Chorizo Sausage,Lentil Tomato and Chorizo Sausage,Blended,,Legume,Yes,Aggregate,Ingredient Card,11317,NA,86.3,NA,0.0076,-0.2536,0
+Maryland,Chorizo Sausage,Lentil Tomato and Chorizo Sausage,Blended,,Legume,Yes,Aggregate,Control,7571,NA,77.35,NA,0.0102,0.0000,0
+Maryland,Southwest Enchilada Bake,Southwest Quinoa Chicken Enchilada Bake,Addition,Yes,Grain,No,Single,Ingredient Card,3457,NA,50.05,NA,0.0145,4.9897,1
+Maryland,Southwest Enchilada Bake,Southwest Quinoa Chicken Enchilada Bake,Addition,Yes,Grain,Yes,Single,Substitution,3807,NA,18.6,NA,0.0049,1.0213,1
+Maryland,Southwest Enchilada Bake,Southwest Quinoa Chicken Enchilada Bake,Addition,Yes,Grain,No,Single,Control,3617,NA,5.65,NA,0.0016,-0.3537,0
+Maryland,Southwest Enchilada Bake,Southwest Quinoa Chicken Enchilada Bake,Addition,Yes,Grain,Yes,Single,Chef Recommendation,3867,NA,19.95,NA,0.0052,1.1344,1
+Maryland,Southwest Enchilada Bake,Southwest Quinoa Chicken Enchilada Bake,Addition,Yes,Grain,No,Single,Control,3954,NA,12.65,NA,0.0032,0.3236,1
+Maryland,Southwest Enchilada Bake,Southwest Quinoa Chicken Enchilada Bake,Addition,Yes,Grain,No,Single,Ingredient Card,3881,NA,30.15,NA,0.0078,2.2140,1
+Maryland,Southwest Enchilada Bake,Southwest Quinoa Chicken Enchilada Bake,Addition,Yes,Grain,No,Single,Ingredient Card,3979,NA,18.4,NA,0.0046,0.9131,1
+Maryland,Southwest Enchilada Bake,Southwest Quinoa Chicken Enchilada Bake,Addition,Yes,Grain,Yes,Aggregate,Ingredient Card,11317,NA,98.6,NA,0.0087,2.6045,1
+Maryland,Southwest Enchilada Bake,Southwest Quinoa Chicken Enchilada Bake,Addition,Yes,Grain,Yes,Aggregate,Control,7571,NA,18.3,NA,0.0024,0.0000,0
+Maryland,Ground Beef Taco Meat,Black Bean Pepper Beef Taco Meat,Blended,Yes,Legume,No,Single,Ingredient Card,3524,NA,53.55,NA,0.0152,-0.5545,0
+Maryland,Ground Beef Taco Meat,Black Bean Pepper Beef Taco Meat,Blended,Yes,Legume,Yes,Single,Substitution,4483,NA,104.35,NA,0.0233,-0.3176,0
+Maryland,Ground Beef Taco Meat,Black Bean Pepper Beef Taco Meat,Blended,Yes,Legume,No,Single,Control,3975,NA,207,NA,0.0521,0.5268,1
+Maryland,Ground Beef Taco Meat,Black Bean Pepper Beef Taco Meat,Blended,Yes,Legume,Yes,Single,Chef Recommendation,4162,NA,211.75,NA,0.0509,0.4916,1
+Maryland,Ground Beef Taco Meat,Black Bean Pepper Beef Taco Meat,Blended,Yes,Legume,No,Single,Control,4372,NA,77.7,NA,0.0178,-0.4789,0
+Maryland,Ground Beef Taco Meat,Black Bean Pepper Beef Taco Meat,Blended,Yes,Legume,No,Single,Ingredient Card,4111,NA,88,NA,0.0214,-0.3724,0
 Maryland,Ground Beef Taco Meat,Black Bean Pepper Beef Taco Meat,Blended,Yes,Legume,No,Single,Ingredient Card,NA,NA,NA,NA,NA,NA,NA
-Maryland,Ground Beef Taco Meat,Black Bean Pepper Beef Taco Meat,Blended,Yes,Legume,Yes,Aggregate,Ingredient Card,7635,NA,141.55,NA,1.85%,-45.64%,0
-Maryland,Ground Beef Taco Meat,Black Bean Pepper Beef Taco Meat,Blended,Yes,Legume,Yes,Aggregate,Control,8347,NA,284.7,NA,3.41%,0.00%,0
-Maryland,Enchilada Suizas,Enchilada Suizas Wild Rice Chicken,Addition,Yes,Grain,No,Single,Ingredient Card,3524,NA,11,NA,0.31%,-23.48%,0
-Maryland,Enchilada Suizas,Enchilada Suizas Wild Rice Chicken,Addition,Yes,Grain,Yes,Single,Substitution,4483,NA,26.5,NA,0.59%,44.91%,1
-Maryland,Enchilada Suizas,Enchilada Suizas Wild Rice Chicken,Addition,Yes,Grain,No,Single,Control,3975,NA,26.1,NA,0.66%,60.96%,1
-Maryland,Enchilada Suizas,Enchilada Suizas Wild Rice Chicken,Addition,Yes,Grain,Yes,Single,Chef Recommendation,4162,NA,45.15,NA,1.08%,165.93%,1
-Maryland,Enchilada Suizas,Enchilada Suizas Wild Rice Chicken,Addition,Yes,Grain,No,Single,Control,4372,NA,7.95,NA,0.18%,-55.42%,0
-Maryland,Enchilada Suizas,Enchilada Suizas Wild Rice Chicken,Addition,Yes,Grain,No,Single,Ingredient Card,4111,NA,22.4,NA,0.54%,33.57%,1
+Maryland,Ground Beef Taco Meat,Black Bean Pepper Beef Taco Meat,Blended,Yes,Legume,Yes,Aggregate,Ingredient Card,7635,NA,141.55,NA,0.0185,-0.4564,0
+Maryland,Ground Beef Taco Meat,Black Bean Pepper Beef Taco Meat,Blended,Yes,Legume,Yes,Aggregate,Control,8347,NA,284.7,NA,0.0341,0.0000,0
+Maryland,Enchilada Suizas,Enchilada Suizas Wild Rice Chicken,Addition,Yes,Grain,No,Single,Ingredient Card,3524,NA,11,NA,0.0031,-0.2348,0
+Maryland,Enchilada Suizas,Enchilada Suizas Wild Rice Chicken,Addition,Yes,Grain,Yes,Single,Substitution,4483,NA,26.5,NA,0.0059,0.4491,1
+Maryland,Enchilada Suizas,Enchilada Suizas Wild Rice Chicken,Addition,Yes,Grain,No,Single,Control,3975,NA,26.1,NA,0.0066,0.6096,1
+Maryland,Enchilada Suizas,Enchilada Suizas Wild Rice Chicken,Addition,Yes,Grain,Yes,Single,Chef Recommendation,4162,NA,45.15,NA,0.0108,1.6593,1
+Maryland,Enchilada Suizas,Enchilada Suizas Wild Rice Chicken,Addition,Yes,Grain,No,Single,Control,4372,NA,7.95,NA,0.0018,-0.5542,0
+Maryland,Enchilada Suizas,Enchilada Suizas Wild Rice Chicken,Addition,Yes,Grain,No,Single,Ingredient Card,4111,NA,22.4,NA,0.0054,0.3357,1
 Maryland,Enchilada Suizas,Enchilada Suizas Wild Rice Chicken,Addition,Yes,Grain,No,Single,Ingredient Card,NA,NA,NA,NA,NA,NA,NA
-Maryland,Enchilada Suizas,Enchilada Suizas Wild Rice Chicken,Addition,Yes,Grain,Yes,Aggregate,Ingredient Card,7635,NA,33.4,NA,0.44%,7.24%,1
-Maryland,Enchilada Suizas,Enchilada Suizas Wild Rice Chicken,Addition,Yes,Grain,Yes,Aggregate,Control,8347,NA,34.05,NA,0.41%,0.00%,0
-Maryland,Pork Carnitas,Maitake Mushroom Pork Carnitas,Blended,No,Mushroom,No,Single,Ingredient Card,2699,NA,16.65,NA,0.62%,-60.53%,0
-Maryland,Pork Carnitas,Maitake Mushroom Pork Carnitas,Blended,No,Mushroom,Yes,Single,Substitution,3840,NA,34.45,NA,0.90%,-42.60%,0
-Maryland,Pork Carnitas,Maitake Mushroom Pork Carnitas,Blended,No,Mushroom,No,Single,Control,3769,NA,89.1,NA,2.36%,51.25%,1
-Maryland,Pork Carnitas,Maitake Mushroom Pork Carnitas,Blended,No,Mushroom,Yes,Single,Chef Recommendation,3356,NA,67.4,NA,2.01%,28.50%,1
-Maryland,Pork Carnitas,Maitake Mushroom Pork Carnitas,Blended,No,Mushroom,No,Single,Control,4008,NA,32.45,NA,0.81%,-48.20%,0
+Maryland,Enchilada Suizas,Enchilada Suizas Wild Rice Chicken,Addition,Yes,Grain,Yes,Aggregate,Ingredient Card,7635,NA,33.4,NA,0.0044,0.0724,1
+Maryland,Enchilada Suizas,Enchilada Suizas Wild Rice Chicken,Addition,Yes,Grain,Yes,Aggregate,Control,8347,NA,34.05,NA,0.0041,0.0000,0
+Maryland,Pork Carnitas,Maitake Mushroom Pork Carnitas,Blended,No,Mushroom,No,Single,Ingredient Card,2699,NA,16.65,NA,0.0062,-0.6053,0
+Maryland,Pork Carnitas,Maitake Mushroom Pork Carnitas,Blended,No,Mushroom,Yes,Single,Substitution,3840,NA,34.45,NA,0.0090,-0.4260,0
+Maryland,Pork Carnitas,Maitake Mushroom Pork Carnitas,Blended,No,Mushroom,No,Single,Control,3769,NA,89.1,NA,0.0236,0.5125,1
+Maryland,Pork Carnitas,Maitake Mushroom Pork Carnitas,Blended,No,Mushroom,Yes,Single,Chef Recommendation,3356,NA,67.4,NA,0.0201,0.2850,1
+Maryland,Pork Carnitas,Maitake Mushroom Pork Carnitas,Blended,No,Mushroom,No,Single,Control,4008,NA,32.45,NA,0.0081,-0.4820,0
 Maryland,Pork Carnitas,Maitake Mushroom Pork Carnitas,Blended,No,Mushroom,No,Single,Ingredient Card,NA,NA,NA,NA,NA,NA,NA
-Maryland,Pork Carnitas,Maitake Mushroom Pork Carnitas,Blended,No,Mushroom,No,Single,Ingredient Card,4048,NA,72.25,NA,1.78%,14.20%,1
-Maryland,Pork Carnitas,Maitake Mushroom Pork Carnitas,Blended,No,Mushroom,Yes,Aggregate,Ingredient Card,6747,NA,88.9,NA,1.32%,-15.70%,0
-Maryland,Pork Carnitas,Maitake Mushroom Pork Carnitas,Blended,No,Mushroom,Yes,Aggregate,Control,7777,NA,121.55,NA,1.56%,0.00%,0
-Maryland,Ground Beef Enchilada Casserole,Adzuki Bean Beef Enchilada Casserole,Addition,Yes,Legume,No,Single,Ingredient Card,2699,NA,7.1,NA,0.26%,-67.35%,0
-Maryland,Ground Beef Enchilada Casserole,Adzuki Bean Beef Enchilada Casserole,Addition,Yes,Legume,Yes,Single,Substitution,3840,NA,22.15,NA,0.58%,-28.40%,0
-Maryland,Ground Beef Enchilada Casserole,Adzuki Bean Beef Enchilada Casserole,Addition,Yes,Legume,No,Single,Control,3769,NA,18.6,NA,0.49%,-38.74%,0
-Maryland,Ground Beef Enchilada Casserole,Adzuki Bean Beef Enchilada Casserole,Addition,Yes,Legume,Yes,Single,Chef Recommendation,3356,NA,25.32,NA,0.75%,-6.34%,0
-Maryland,Ground Beef Enchilada Casserole,Adzuki Bean Beef Enchilada Casserole,Addition,Yes,Legume,No,Single,Control,4008,NA,44.05,NA,1.10%,36.43%,1
+Maryland,Pork Carnitas,Maitake Mushroom Pork Carnitas,Blended,No,Mushroom,No,Single,Ingredient Card,4048,NA,72.25,NA,0.0178,0.1420,1
+Maryland,Pork Carnitas,Maitake Mushroom Pork Carnitas,Blended,No,Mushroom,Yes,Aggregate,Ingredient Card,6747,NA,88.9,NA,0.0132,-0.1570,0
+Maryland,Pork Carnitas,Maitake Mushroom Pork Carnitas,Blended,No,Mushroom,Yes,Aggregate,Control,7777,NA,121.55,NA,0.0156,0.0000,0
+Maryland,Ground Beef Enchilada Casserole,Adzuki Bean Beef Enchilada Casserole,Addition,Yes,Legume,No,Single,Ingredient Card,2699,NA,7.1,NA,0.0026,-0.6735,0
+Maryland,Ground Beef Enchilada Casserole,Adzuki Bean Beef Enchilada Casserole,Addition,Yes,Legume,Yes,Single,Substitution,3840,NA,22.15,NA,0.0058,-0.2840,0
+Maryland,Ground Beef Enchilada Casserole,Adzuki Bean Beef Enchilada Casserole,Addition,Yes,Legume,No,Single,Control,3769,NA,18.6,NA,0.0049,-0.3874,0
+Maryland,Ground Beef Enchilada Casserole,Adzuki Bean Beef Enchilada Casserole,Addition,Yes,Legume,Yes,Single,Chef Recommendation,3356,NA,25.32,NA,0.0075,-0.0634,0
+Maryland,Ground Beef Enchilada Casserole,Adzuki Bean Beef Enchilada Casserole,Addition,Yes,Legume,No,Single,Control,4008,NA,44.05,NA,0.0110,0.3643,1
 Maryland,Ground Beef Enchilada Casserole,Adzuki Bean Beef Enchilada Casserole,Addition,Yes,Legume,No,Single,Ingredient Card,NA,NA,NA,NA,NA,NA,NA
-Maryland,Ground Beef Enchilada Casserole,Adzuki Bean Beef Enchilada Casserole,Addition,Yes,Legume,No,Single,Ingredient Card,4048,NA,38.9,NA,0.96%,19.29%,1
-Maryland,Ground Beef Enchilada Casserole,Adzuki Bean Beef Enchilada Casserole,Addition,Yes,Legume,Yes,Aggregate,Ingredient Card,6747,NA,46,NA,0.68%,-15.37%,0
-Maryland,Ground Beef Enchilada Casserole,Adzuki Bean Beef Enchilada Casserole,Addition,Yes,Legume,Yes,Aggregate,Control,7777,NA,62.65,NA,0.81%,0.00%,0
+Maryland,Ground Beef Enchilada Casserole,Adzuki Bean Beef Enchilada Casserole,Addition,Yes,Legume,No,Single,Ingredient Card,4048,NA,38.9,NA,0.0096,0.1929,1
+Maryland,Ground Beef Enchilada Casserole,Adzuki Bean Beef Enchilada Casserole,Addition,Yes,Legume,Yes,Aggregate,Ingredient Card,6747,NA,46,NA,0.0068,-0.1537,0
+Maryland,Ground Beef Enchilada Casserole,Adzuki Bean Beef Enchilada Casserole,Addition,Yes,Legume,Yes,Aggregate,Control,7777,NA,62.65,NA,0.0081,0.0000,0
 Maryland,Chicken Enchiladas Verde,Chicken Wild Rice Enchiladas Verde,Addition,Yes,Grain,No,Single,Ingredient Card,NA,NA,NA,NA,NA,NA,NA
 Maryland,Chicken Enchiladas Verde,Chicken Wild Rice Enchiladas Verde,Addition,Yes,Grain,Yes,Single,Substitution,NA,NA,NA,NA,NA,NA,NA
-Maryland,Chicken Enchiladas Verde,Chicken Wild Rice Enchiladas Verde,Addition,Yes,Grain,No,Single,Control,3858,NA,10.1,NA,0.26%,-50.34%,0
+Maryland,Chicken Enchiladas Verde,Chicken Wild Rice Enchiladas Verde,Addition,Yes,Grain,No,Single,Control,3858,NA,10.1,NA,0.0026,-0.5034,0
 Maryland,Chicken Enchiladas Verde,Chicken Wild Rice Enchiladas Verde,Addition,Yes,Grain,Yes,Single,Chef Recommendation,NA,NA,NA,NA,NA,NA,NA
-Maryland,Chicken Enchiladas Verde,Chicken Wild Rice Enchiladas Verde,Addition,Yes,Grain,No,Single,Control,4128,NA,32,NA,0.78%,47.05%,1
-Maryland,Chicken Enchiladas Verde,Chicken Wild Rice Enchiladas Verde,Addition,Yes,Grain,No,Single,Ingredient Card,3927,NA,8.65,NA,0.22%,-58.22%,0
-Maryland,Chicken Enchiladas Verde,Chicken Wild Rice Enchiladas Verde,Addition,Yes,Grain,No,Single,Ingredient Card,3909,NA,16.9,NA,0.43%,-17.99%,0
-Maryland,Chicken Enchiladas Verde,Chicken Wild Rice Enchiladas Verde,Addition,Yes,Grain,Yes,Aggregate,Ingredient Card,7836,NA,25.55,NA,0.33%,-38.15%,0
-Maryland,Chicken Enchiladas Verde,Chicken Wild Rice Enchiladas Verde,Addition,Yes,Grain,Yes,Aggregate,Control,7986,NA,42.1,NA,0.53%,0.00%,0
+Maryland,Chicken Enchiladas Verde,Chicken Wild Rice Enchiladas Verde,Addition,Yes,Grain,No,Single,Control,4128,NA,32,NA,0.0078,0.4705,1
+Maryland,Chicken Enchiladas Verde,Chicken Wild Rice Enchiladas Verde,Addition,Yes,Grain,No,Single,Ingredient Card,3927,NA,8.65,NA,0.0022,-0.5822,0
+Maryland,Chicken Enchiladas Verde,Chicken Wild Rice Enchiladas Verde,Addition,Yes,Grain,No,Single,Ingredient Card,3909,NA,16.9,NA,0.0043,-0.1799,0
+Maryland,Chicken Enchiladas Verde,Chicken Wild Rice Enchiladas Verde,Addition,Yes,Grain,Yes,Aggregate,Ingredient Card,7836,NA,25.55,NA,0.0033,-0.3815,0
+Maryland,Chicken Enchiladas Verde,Chicken Wild Rice Enchiladas Verde,Addition,Yes,Grain,Yes,Aggregate,Control,7986,NA,42.1,NA,0.0053,0.0000,0
 Maryland,Parmesan Roasted Yukon Potatoes with Fresh Herbs,Parmesan Roasted Yukon Potatoes Jicima with Fresh Herbs,Addition,No,Vegetable,No,Single,Ingredient Card,NA,NA,NA,NA,NA,NA,NA
-Maryland,Parmesan Roasted Yukon Potatoes with Fresh Herbs,Parmesan Roasted Yukon Potatoes Jicima with Fresh Herbs,Addition,No,Vegetable,Yes,Single,Substitution,4397,NA,77,NA,1.75%,67.39%,1
-Maryland,Parmesan Roasted Yukon Potatoes with Fresh Herbs,Parmesan Roasted Yukon Potatoes Jicima with Fresh Herbs,Addition,No,Vegetable,No,Single,Control,3996,NA,35.25,NA,0.88%,-15.68%,0
-Maryland,Parmesan Roasted Yukon Potatoes with Fresh Herbs,Parmesan Roasted Yukon Potatoes Jicima with Fresh Herbs,Addition,No,Vegetable,Yes,Single,Chef Recommendation,4105,NA,43.4,NA,1.06%,1.06%,1
-Maryland,Parmesan Roasted Yukon Potatoes with Fresh Herbs,Parmesan Roasted Yukon Potatoes Jicima with Fresh Herbs,Addition,No,Vegetable,No,Single,Control,4057,NA,49,NA,1.21%,15.45%,1
-Maryland,Parmesan Roasted Yukon Potatoes with Fresh Herbs,Parmesan Roasted Yukon Potatoes Jicima with Fresh Herbs,Addition,No,Vegetable,No,Single,Ingredient Card,4109,NA,38.05,NA,0.93%,-11.49%,0
-Maryland,Parmesan Roasted Yukon Potatoes with Fresh Herbs,Parmesan Roasted Yukon Potatoes Jicima with Fresh Herbs,Addition,No,Vegetable,No,Single,Ingredient Card,4117,NA,21,NA,0.51%,-51.24%,0
-Maryland,Parmesan Roasted Yukon Potatoes with Fresh Herbs,Parmesan Roasted Yukon Potatoes Jicima with Fresh Herbs,Addition,No,Vegetable,Yes,Aggregate,Ingredient Card,8226,NA,59.05,NA,0.72%,-31.39%,0
-Maryland,Parmesan Roasted Yukon Potatoes with Fresh Herbs,Parmesan Roasted Yukon Potatoes Jicima with Fresh Herbs,Addition,No,Vegetable,Yes,Aggregate,Control,8053,NA,84.25,NA,1.05%,0.00%,0
+Maryland,Parmesan Roasted Yukon Potatoes with Fresh Herbs,Parmesan Roasted Yukon Potatoes Jicima with Fresh Herbs,Addition,No,Vegetable,Yes,Single,Substitution,4397,NA,77,NA,0.0175,0.6739,1
+Maryland,Parmesan Roasted Yukon Potatoes with Fresh Herbs,Parmesan Roasted Yukon Potatoes Jicima with Fresh Herbs,Addition,No,Vegetable,No,Single,Control,3996,NA,35.25,NA,0.0088,-0.1568,0
+Maryland,Parmesan Roasted Yukon Potatoes with Fresh Herbs,Parmesan Roasted Yukon Potatoes Jicima with Fresh Herbs,Addition,No,Vegetable,Yes,Single,Chef Recommendation,4105,NA,43.4,NA,0.0106,0.0106,1
+Maryland,Parmesan Roasted Yukon Potatoes with Fresh Herbs,Parmesan Roasted Yukon Potatoes Jicima with Fresh Herbs,Addition,No,Vegetable,No,Single,Control,4057,NA,49,NA,0.0121,0.1545,1
+Maryland,Parmesan Roasted Yukon Potatoes with Fresh Herbs,Parmesan Roasted Yukon Potatoes Jicima with Fresh Herbs,Addition,No,Vegetable,No,Single,Ingredient Card,4109,NA,38.05,NA,0.0093,-0.1149,0
+Maryland,Parmesan Roasted Yukon Potatoes with Fresh Herbs,Parmesan Roasted Yukon Potatoes Jicima with Fresh Herbs,Addition,No,Vegetable,No,Single,Ingredient Card,4117,NA,21,NA,0.0051,-0.5124,0
+Maryland,Parmesan Roasted Yukon Potatoes with Fresh Herbs,Parmesan Roasted Yukon Potatoes Jicima with Fresh Herbs,Addition,No,Vegetable,Yes,Aggregate,Ingredient Card,8226,NA,59.05,NA,0.0072,-0.3139,0
+Maryland,Parmesan Roasted Yukon Potatoes with Fresh Herbs,Parmesan Roasted Yukon Potatoes Jicima with Fresh Herbs,Addition,No,Vegetable,Yes,Aggregate,Control,8053,NA,84.25,NA,0.0105,0.0000,0
 Maryland,Balsamic Roasted Mushrooms and Spinach,Balsamic Roasted Mushrooms and Watercress,Addition,No,Vegetable,No,Single,Ingredient Card,NA,NA,NA,NA,NA,NA,NA
-Maryland,Balsamic Roasted Mushrooms and Spinach,Balsamic Roasted Mushrooms and Watercress,Addition,No,Vegetable,Yes,Single,Substitution,4397,NA,66.3,NA,1.51%,104.42%,1
-Maryland,Balsamic Roasted Mushrooms and Spinach,Balsamic Roasted Mushrooms and Watercress,Addition,No,Vegetable,No,Single,Control,3996,NA,30,NA,0.75%,1.78%,1
-Maryland,Balsamic Roasted Mushrooms and Spinach,Balsamic Roasted Mushrooms and Watercress,Addition,No,Vegetable,Yes,Single,Chef Recommendation,4105,NA,27.6,NA,0.67%,-8.85%,0
-Maryland,Balsamic Roasted Mushrooms and Spinach,Balsamic Roasted Mushrooms and Watercress,Addition,No,Vegetable,No,Single,Control,4057,NA,29.4,NA,0.72%,-1.75%,0
-Maryland,Balsamic Roasted Mushrooms and Spinach,Balsamic Roasted Mushrooms and Watercress,Addition,No,Vegetable,No,Single,Ingredient Card,4109,NA,34.8,NA,0.85%,14.82%,1
-Maryland,Balsamic Roasted Mushrooms and Spinach,Balsamic Roasted Mushrooms and Watercress,Addition,No,Vegetable,No,Single,Ingredient Card,4117,NA,19.1,NA,0.46%,-37.10%,0
-Maryland,Balsamic Roasted Mushrooms and Spinach,Balsamic Roasted Mushrooms and Watercress,Addition,No,Vegetable,Yes,Aggregate,Ingredient Card,8226,NA,53.9,NA,0.66%,-11.17%,0
-Maryland,Balsamic Roasted Mushrooms and Spinach,Balsamic Roasted Mushrooms and Watercress,Addition,No,Vegetable,Yes,Aggregate,Control,8053,NA,59.4,NA,0.74%,0.00%,0
+Maryland,Balsamic Roasted Mushrooms and Spinach,Balsamic Roasted Mushrooms and Watercress,Addition,No,Vegetable,Yes,Single,Substitution,4397,NA,66.3,NA,0.0151,1.0442,1
+Maryland,Balsamic Roasted Mushrooms and Spinach,Balsamic Roasted Mushrooms and Watercress,Addition,No,Vegetable,No,Single,Control,3996,NA,30,NA,0.0075,0.0178,1
+Maryland,Balsamic Roasted Mushrooms and Spinach,Balsamic Roasted Mushrooms and Watercress,Addition,No,Vegetable,Yes,Single,Chef Recommendation,4105,NA,27.6,NA,0.0067,-0.0885,0
+Maryland,Balsamic Roasted Mushrooms and Spinach,Balsamic Roasted Mushrooms and Watercress,Addition,No,Vegetable,No,Single,Control,4057,NA,29.4,NA,0.0072,-0.0175,0
+Maryland,Balsamic Roasted Mushrooms and Spinach,Balsamic Roasted Mushrooms and Watercress,Addition,No,Vegetable,No,Single,Ingredient Card,4109,NA,34.8,NA,0.0085,0.1482,1
+Maryland,Balsamic Roasted Mushrooms and Spinach,Balsamic Roasted Mushrooms and Watercress,Addition,No,Vegetable,No,Single,Ingredient Card,4117,NA,19.1,NA,0.0046,-0.3710,0
+Maryland,Balsamic Roasted Mushrooms and Spinach,Balsamic Roasted Mushrooms and Watercress,Addition,No,Vegetable,Yes,Aggregate,Ingredient Card,8226,NA,53.9,NA,0.0066,-0.1117,0
+Maryland,Balsamic Roasted Mushrooms and Spinach,Balsamic Roasted Mushrooms and Watercress,Addition,No,Vegetable,Yes,Aggregate,Control,8053,NA,59.4,NA,0.0074,0.0000,0
 Maryland,Greek Baked Swai with Tomatoes and Onions,Brick Oven Roasted Balsamic Glaze Mozzarella Quinoa Roma Tomatoes,Addition,No,Grain,No,Single,Ingredient Card,NA,NA,NA,NA,NA,NA,NA
-Maryland,Greek Baked Swai with Tomatoes and Onions,Brick Oven Roasted Balsamic Glaze Mozzarella Quinoa Roma Tomatoes,Addition,No,Grain,Yes,Single,Substitution,4397,NA,84.55,NA,1.92%,292.53%,1
-Maryland,Greek Baked Swai with Tomatoes and Onions,Brick Oven Roasted Balsamic Glaze Mozzarella Quinoa Roma Tomatoes,Addition,No,Grain,No,Single,Control,3996,NA,19.95,NA,0.50%,1.91%,1
-Maryland,Greek Baked Swai with Tomatoes and Onions,Brick Oven Roasted Balsamic Glaze Mozzarella Quinoa Roma Tomatoes,Addition,No,Grain,Yes,Single,Chef Recommendation,4105,NA,37.35,NA,0.91%,85.73%,1
-Maryland,Greek Baked Swai with Tomatoes and Onions,Brick Oven Roasted Balsamic Glaze Mozzarella Quinoa Roma Tomatoes,Addition,No,Grain,No,Single,Control,4057,NA,19.5,NA,0.48%,-1.88%,0
-Maryland,Greek Baked Swai with Tomatoes and Onions,Brick Oven Roasted Balsamic Glaze Mozzarella Quinoa Roma Tomatoes,Addition,No,Grain,No,Single,Ingredient Card,4109,NA,22.4,NA,0.55%,11.28%,1
-Maryland,Greek Baked Swai with Tomatoes and Onions,Brick Oven Roasted Balsamic Glaze Mozzarella Quinoa Roma Tomatoes,Addition,No,Grain,No,Single,Ingredient Card,4117,NA,20.3,NA,0.49%,0.65%,1
-Maryland,Greek Baked Swai with Tomatoes and Onions,Brick Oven Roasted Balsamic Glaze Mozzarella Quinoa Roma Tomatoes,Addition,No,Grain,Yes,Aggregate,Ingredient Card,8226,NA,42.7,NA,0.52%,5.96%,1
-Maryland,Greek Baked Swai with Tomatoes and Onions,Brick Oven Roasted Balsamic Glaze Mozzarella Quinoa Roma Tomatoes,Addition,No,Grain,Yes,Aggregate,Control,8053,NA,39.45,NA,0.49%,0.00%,0
-Maryland,Roasted Dijon Beets Apples and Fennel,Roasted Dijon Watercress Beets Apples and Fennel,Addition,No,Vegetable,No,Single,Ingredient Card,3457,NA,29.7,NA,0.86%,-7.08%,0
-Maryland,Roasted Dijon Beets Apples and Fennel,Roasted Dijon Watercress Beets Apples and Fennel,Addition,No,Vegetable,Yes,Single,Substitution,3807,NA,25.5,NA,0.67%,-27.55%,0
-Maryland,Roasted Dijon Beets Apples and Fennel,Roasted Dijon Watercress Beets Apples and Fennel,Addition,No,Vegetable,No,Single,Control,3617,NA,32.5,NA,0.90%,-2.82%,0
-Maryland,Roasted Dijon Beets Apples and Fennel,Roasted Dijon Watercress Beets Apples and Fennel,Addition,No,Vegetable,Yes,Single,Chef Recommendation,3867,NA,28.8,NA,0.74%,-19.45%,0
-Maryland,Roasted Dijon Beets Apples and Fennel,Roasted Dijon Watercress Beets Apples and Fennel,Addition,No,Vegetable,No,Single,Control,3954,NA,37.5,NA,0.95%,2.58%,1
-Maryland,Roasted Dijon Beets Apples and Fennel,Roasted Dijon Watercress Beets Apples and Fennel,Addition,No,Vegetable,No,Single,Ingredient Card,3881,NA,31.6,NA,0.81%,-11.94%,0
-Maryland,Roasted Dijon Beets Apples and Fennel,Roasted Dijon Watercress Beets Apples and Fennel,Addition,No,Vegetable,No,Single,Ingredient Card,3979,NA,23.95,NA,0.60%,-34.90%,0
-Maryland,Roasted Dijon Beets Apples and Fennel,Roasted Dijon Watercress Beets Apples and Fennel,Addition,No,Vegetable,Yes,Aggregate,Ingredient Card,11317,NA,85.25,NA,0.75%,-18.53%,0
-Maryland,Roasted Dijon Beets Apples and Fennel,Roasted Dijon Watercress Beets Apples and Fennel,Addition,No,Vegetable,Yes,Aggregate,Control,7571,NA,70,NA,0.92%,0.00%,0
-Maryland,Rosemary Onion Roasted Button Mushrooms,Rosemary Onion Roasted Jicama and Button Mushrooms,Addition,No,Vegetable,No,Single,Ingredient Card,3457,NA,19.2,NA,0.56%,-28.49%,0
-Maryland,Rosemary Onion Roasted Button Mushrooms,Rosemary Onion Roasted Jicama and Button Mushrooms,Addition,No,Vegetable,Yes,Single,Substitution,3807,NA,24.2,NA,0.64%,-18.15%,0
-Maryland,Rosemary Onion Roasted Button Mushrooms,Rosemary Onion Roasted Jicama and Button Mushrooms,Addition,No,Vegetable,No,Single,Control,3617,NA,29.1,NA,0.80%,3.59%,1
-Maryland,Rosemary Onion Roasted Button Mushrooms,Rosemary Onion Roasted Jicama and Button Mushrooms,Addition,No,Vegetable,Yes,Single,Chef Recommendation,3867,NA,16,NA,0.41%,-46.73%,0
-Maryland,Rosemary Onion Roasted Button Mushrooms,Rosemary Onion Roasted Jicama and Button Mushrooms,Addition,No,Vegetable,No,Single,Control,3954,NA,29.7,NA,0.75%,-3.28%,0
-Maryland,Rosemary Onion Roasted Button Mushrooms,Rosemary Onion Roasted Jicama and Button Mushrooms,Addition,No,Vegetable,No,Single,Ingredient Card,3881,NA,15.9,NA,0.41%,-47.25%,0
-Maryland,Rosemary Onion Roasted Button Mushrooms,Rosemary Onion Roasted Jicama and Button Mushrooms,Addition,No,Vegetable,No,Single,Ingredient Card,3979,NA,15.25,NA,0.38%,-50.65%,0
-Maryland,Rosemary Onion Roasted Button Mushrooms,Rosemary Onion Roasted Jicama and Button Mushrooms,Addition,No,Vegetable,Yes,Aggregate,Ingredient Card,11317,NA,50.35,NA,0.44%,-42.71%,0
-Maryland,Rosemary Onion Roasted Button Mushrooms,Rosemary Onion Roasted Jicama and Button Mushrooms,Addition,No,Vegetable,Yes,Aggregate,Control,7571,NA,58.8,NA,0.78%,0.00%,0
-Maryland,Brick Oven Roasted Basil Parmesan Roma Tomatoes,Basil Parmesan Wild Rice and Roasted Roma Tomatoes,Addition,No,Grain,No,Single,Ingredient Card,3457,NA,20.7,NA,0.60%,54.20%,1
-Maryland,Brick Oven Roasted Basil Parmesan Roma Tomatoes,Basil Parmesan Wild Rice and Roasted Roma Tomatoes,Addition,No,Grain,Yes,Single,Substitution,3807,NA,38.25,NA,1.00%,158.73%,1
-Maryland,Brick Oven Roasted Basil Parmesan Roma Tomatoes,Basil Parmesan Wild Rice and Roasted Roma Tomatoes,Addition,No,Grain,No,Single,Control,3617,NA,13.2,NA,0.36%,-6.02%,0
-Maryland,Brick Oven Roasted Basil Parmesan Roma Tomatoes,Basil Parmesan Wild Rice and Roasted Roma Tomatoes,Addition,No,Grain,Yes,Single,Chef Recommendation,3867,NA,37.5,NA,0.97%,149.73%,1
-Maryland,Brick Oven Roasted Basil Parmesan Roma Tomatoes,Basil Parmesan Wild Rice and Roasted Roma Tomatoes,Addition,No,Grain,No,Single,Control,3954,NA,16.2,NA,0.41%,5.51%,1
-Maryland,Brick Oven Roasted Basil Parmesan Roma Tomatoes,Basil Parmesan Wild Rice and Roasted Roma Tomatoes,Addition,No,Grain,No,Single,Ingredient Card,3881,NA,39.9,NA,1.03%,164.75%,1
-Maryland,Brick Oven Roasted Basil Parmesan Roma Tomatoes,Basil Parmesan Wild Rice and Roasted Roma Tomatoes,Addition,No,Grain,No,Single,Ingredient Card,3979,NA,30.65,NA,0.77%,98.36%,1
-Maryland,Brick Oven Roasted Basil Parmesan Roma Tomatoes,Basil Parmesan Wild Rice and Roasted Roma Tomatoes,Addition,No,Grain,Yes,Aggregate,Ingredient Card,11317,NA,91.25,NA,0.81%,107.64%,1
-Maryland,Brick Oven Roasted Basil Parmesan Roma Tomatoes,Basil Parmesan Wild Rice and Roasted Roma Tomatoes,Addition,No,Grain,Yes,Aggregate,Control,7571,NA,29.4,NA,0.39%,0.00%,0
-Maryland,Garlic and Onion Roasted Rutabaga,Garlic and Onion Watercress Roasted Rutabaga,Addition,No,Vegetable,No,Single,Ingredient Card,3524,NA,13.95,NA,0.40%,28.98%,1
-Maryland,Garlic and Onion Roasted Rutabaga,Garlic and Onion Watercress Roasted Rutabaga,Addition,No,Vegetable,Yes,Single,Substitution,4483,NA,16.95,NA,0.38%,23.19%,1
-Maryland,Garlic and Onion Roasted Rutabaga,Garlic and Onion Watercress Roasted Rutabaga,Addition,No,Vegetable,No,Single,Control,3975,NA,12.2,NA,0.31%,0.00%,0
-Maryland,Garlic and Onion Roasted Rutabaga,Garlic and Onion Watercress Roasted Rutabaga,Addition,No,Vegetable,Yes,Single,Chef Recommendation,4162,NA,12.3,NA,0.30%,-3.71%,0
+Maryland,Greek Baked Swai with Tomatoes and Onions,Brick Oven Roasted Balsamic Glaze Mozzarella Quinoa Roma Tomatoes,Addition,No,Grain,Yes,Single,Substitution,4397,NA,84.55,NA,0.0192,2.9253,1
+Maryland,Greek Baked Swai with Tomatoes and Onions,Brick Oven Roasted Balsamic Glaze Mozzarella Quinoa Roma Tomatoes,Addition,No,Grain,No,Single,Control,3996,NA,19.95,NA,0.0050,0.0191,1
+Maryland,Greek Baked Swai with Tomatoes and Onions,Brick Oven Roasted Balsamic Glaze Mozzarella Quinoa Roma Tomatoes,Addition,No,Grain,Yes,Single,Chef Recommendation,4105,NA,37.35,NA,0.0091,0.8573,1
+Maryland,Greek Baked Swai with Tomatoes and Onions,Brick Oven Roasted Balsamic Glaze Mozzarella Quinoa Roma Tomatoes,Addition,No,Grain,No,Single,Control,4057,NA,19.5,NA,0.0048,-0.0188,0
+Maryland,Greek Baked Swai with Tomatoes and Onions,Brick Oven Roasted Balsamic Glaze Mozzarella Quinoa Roma Tomatoes,Addition,No,Grain,No,Single,Ingredient Card,4109,NA,22.4,NA,0.0055,0.1128,1
+Maryland,Greek Baked Swai with Tomatoes and Onions,Brick Oven Roasted Balsamic Glaze Mozzarella Quinoa Roma Tomatoes,Addition,No,Grain,No,Single,Ingredient Card,4117,NA,20.3,NA,0.0049,0.0065,1
+Maryland,Greek Baked Swai with Tomatoes and Onions,Brick Oven Roasted Balsamic Glaze Mozzarella Quinoa Roma Tomatoes,Addition,No,Grain,Yes,Aggregate,Ingredient Card,8226,NA,42.7,NA,0.0052,0.0596,1
+Maryland,Greek Baked Swai with Tomatoes and Onions,Brick Oven Roasted Balsamic Glaze Mozzarella Quinoa Roma Tomatoes,Addition,No,Grain,Yes,Aggregate,Control,8053,NA,39.45,NA,0.0049,0.0000,0
+Maryland,Roasted Dijon Beets Apples and Fennel,Roasted Dijon Watercress Beets Apples and Fennel,Addition,No,Vegetable,No,Single,Ingredient Card,3457,NA,29.7,NA,0.0086,-0.0708,0
+Maryland,Roasted Dijon Beets Apples and Fennel,Roasted Dijon Watercress Beets Apples and Fennel,Addition,No,Vegetable,Yes,Single,Substitution,3807,NA,25.5,NA,0.0067,-0.2755,0
+Maryland,Roasted Dijon Beets Apples and Fennel,Roasted Dijon Watercress Beets Apples and Fennel,Addition,No,Vegetable,No,Single,Control,3617,NA,32.5,NA,0.0090,-0.0282,0
+Maryland,Roasted Dijon Beets Apples and Fennel,Roasted Dijon Watercress Beets Apples and Fennel,Addition,No,Vegetable,Yes,Single,Chef Recommendation,3867,NA,28.8,NA,0.0074,-0.1945,0
+Maryland,Roasted Dijon Beets Apples and Fennel,Roasted Dijon Watercress Beets Apples and Fennel,Addition,No,Vegetable,No,Single,Control,3954,NA,37.5,NA,0.0095,0.0258,1
+Maryland,Roasted Dijon Beets Apples and Fennel,Roasted Dijon Watercress Beets Apples and Fennel,Addition,No,Vegetable,No,Single,Ingredient Card,3881,NA,31.6,NA,0.0081,-0.1194,0
+Maryland,Roasted Dijon Beets Apples and Fennel,Roasted Dijon Watercress Beets Apples and Fennel,Addition,No,Vegetable,No,Single,Ingredient Card,3979,NA,23.95,NA,0.0060,-0.3490,0
+Maryland,Roasted Dijon Beets Apples and Fennel,Roasted Dijon Watercress Beets Apples and Fennel,Addition,No,Vegetable,Yes,Aggregate,Ingredient Card,11317,NA,85.25,NA,0.0075,-0.1853,0
+Maryland,Roasted Dijon Beets Apples and Fennel,Roasted Dijon Watercress Beets Apples and Fennel,Addition,No,Vegetable,Yes,Aggregate,Control,7571,NA,70,NA,0.0092,0.0000,0
+Maryland,Rosemary Onion Roasted Button Mushrooms,Rosemary Onion Roasted Jicama and Button Mushrooms,Addition,No,Vegetable,No,Single,Ingredient Card,3457,NA,19.2,NA,0.0056,-0.2849,0
+Maryland,Rosemary Onion Roasted Button Mushrooms,Rosemary Onion Roasted Jicama and Button Mushrooms,Addition,No,Vegetable,Yes,Single,Substitution,3807,NA,24.2,NA,0.0064,-0.1815,0
+Maryland,Rosemary Onion Roasted Button Mushrooms,Rosemary Onion Roasted Jicama and Button Mushrooms,Addition,No,Vegetable,No,Single,Control,3617,NA,29.1,NA,0.0080,0.0359,1
+Maryland,Rosemary Onion Roasted Button Mushrooms,Rosemary Onion Roasted Jicama and Button Mushrooms,Addition,No,Vegetable,Yes,Single,Chef Recommendation,3867,NA,16,NA,0.0041,-0.4673,0
+Maryland,Rosemary Onion Roasted Button Mushrooms,Rosemary Onion Roasted Jicama and Button Mushrooms,Addition,No,Vegetable,No,Single,Control,3954,NA,29.7,NA,0.0075,-0.0328,0
+Maryland,Rosemary Onion Roasted Button Mushrooms,Rosemary Onion Roasted Jicama and Button Mushrooms,Addition,No,Vegetable,No,Single,Ingredient Card,3881,NA,15.9,NA,0.0041,-0.4725,0
+Maryland,Rosemary Onion Roasted Button Mushrooms,Rosemary Onion Roasted Jicama and Button Mushrooms,Addition,No,Vegetable,No,Single,Ingredient Card,3979,NA,15.25,NA,0.0038,-0.5065,0
+Maryland,Rosemary Onion Roasted Button Mushrooms,Rosemary Onion Roasted Jicama and Button Mushrooms,Addition,No,Vegetable,Yes,Aggregate,Ingredient Card,11317,NA,50.35,NA,0.0044,-0.4271,0
+Maryland,Rosemary Onion Roasted Button Mushrooms,Rosemary Onion Roasted Jicama and Button Mushrooms,Addition,No,Vegetable,Yes,Aggregate,Control,7571,NA,58.8,NA,0.0078,0.0000,0
+Maryland,Brick Oven Roasted Basil Parmesan Roma Tomatoes,Basil Parmesan Wild Rice and Roasted Roma Tomatoes,Addition,No,Grain,No,Single,Ingredient Card,3457,NA,20.7,NA,0.0060,0.5420,1
+Maryland,Brick Oven Roasted Basil Parmesan Roma Tomatoes,Basil Parmesan Wild Rice and Roasted Roma Tomatoes,Addition,No,Grain,Yes,Single,Substitution,3807,NA,38.25,NA,0.0100,1.5873,1
+Maryland,Brick Oven Roasted Basil Parmesan Roma Tomatoes,Basil Parmesan Wild Rice and Roasted Roma Tomatoes,Addition,No,Grain,No,Single,Control,3617,NA,13.2,NA,0.0036,-0.0602,0
+Maryland,Brick Oven Roasted Basil Parmesan Roma Tomatoes,Basil Parmesan Wild Rice and Roasted Roma Tomatoes,Addition,No,Grain,Yes,Single,Chef Recommendation,3867,NA,37.5,NA,0.0097,1.4973,1
+Maryland,Brick Oven Roasted Basil Parmesan Roma Tomatoes,Basil Parmesan Wild Rice and Roasted Roma Tomatoes,Addition,No,Grain,No,Single,Control,3954,NA,16.2,NA,0.0041,0.0551,1
+Maryland,Brick Oven Roasted Basil Parmesan Roma Tomatoes,Basil Parmesan Wild Rice and Roasted Roma Tomatoes,Addition,No,Grain,No,Single,Ingredient Card,3881,NA,39.9,NA,0.0103,1.6475,1
+Maryland,Brick Oven Roasted Basil Parmesan Roma Tomatoes,Basil Parmesan Wild Rice and Roasted Roma Tomatoes,Addition,No,Grain,No,Single,Ingredient Card,3979,NA,30.65,NA,0.0077,0.9836,1
+Maryland,Brick Oven Roasted Basil Parmesan Roma Tomatoes,Basil Parmesan Wild Rice and Roasted Roma Tomatoes,Addition,No,Grain,Yes,Aggregate,Ingredient Card,11317,NA,91.25,NA,0.0081,1.0764,1
+Maryland,Brick Oven Roasted Basil Parmesan Roma Tomatoes,Basil Parmesan Wild Rice and Roasted Roma Tomatoes,Addition,No,Grain,Yes,Aggregate,Control,7571,NA,29.4,NA,0.0039,0.0000,0
+Maryland,Garlic and Onion Roasted Rutabaga,Garlic and Onion Watercress Roasted Rutabaga,Addition,No,Vegetable,No,Single,Ingredient Card,3524,NA,13.95,NA,0.0040,0.2898,1
+Maryland,Garlic and Onion Roasted Rutabaga,Garlic and Onion Watercress Roasted Rutabaga,Addition,No,Vegetable,Yes,Single,Substitution,4483,NA,16.95,NA,0.0038,0.2319,1
+Maryland,Garlic and Onion Roasted Rutabaga,Garlic and Onion Watercress Roasted Rutabaga,Addition,No,Vegetable,No,Single,Control,3975,NA,12.2,NA,0.0031,0.0000,0
+Maryland,Garlic and Onion Roasted Rutabaga,Garlic and Onion Watercress Roasted Rutabaga,Addition,No,Vegetable,Yes,Single,Chef Recommendation,4162,NA,12.3,NA,0.0030,-0.0371,0
 Maryland,Garlic and Onion Roasted Rutabaga,Garlic and Onion Watercress Roasted Rutabaga,Addition,No,Vegetable,No,Single,Control,NA,NA,NA,NA,NA,NA,NA
-Maryland,Garlic and Onion Roasted Rutabaga,Garlic and Onion Watercress Roasted Rutabaga,Addition,No,Vegetable,No,Single,Ingredient Card,4111,NA,9.05,NA,0.22%,-28.27%,0
+Maryland,Garlic and Onion Roasted Rutabaga,Garlic and Onion Watercress Roasted Rutabaga,Addition,No,Vegetable,No,Single,Ingredient Card,4111,NA,9.05,NA,0.0022,-0.2827,0
 Maryland,Garlic and Onion Roasted Rutabaga,Garlic and Onion Watercress Roasted Rutabaga,Addition,No,Vegetable,No,Single,Ingredient Card,NA,NA,NA,NA,NA,NA,NA
-Maryland,Garlic and Onion Roasted Rutabaga,Garlic and Onion Watercress Roasted Rutabaga,Addition,No,Vegetable,Yes,Aggregate,Ingredient Card,7635,NA,23,NA,0.30%,-1.85%,0
-Maryland,Garlic and Onion Roasted Rutabaga,Garlic and Onion Watercress Roasted Rutabaga,Addition,No,Vegetable,Yes,Aggregate,Control,3975,NA,12.2,NA,0.31%,0.00%,0
-Maryland,Cajun Roasted Fingerling Potatoes,Cajun Roasted Jicama and Fingerling Potatoes,Addition,No,Vegetable,No,Single,Ingredient Card,3524,NA,4.5,NA,0.13%,-83.89%,0
-Maryland,Cajun Roasted Fingerling Potatoes,Cajun Roasted Jicama and Fingerling Potatoes,Addition,No,Vegetable,Yes,Single,Substitution,4483,NA,21.8,NA,0.49%,-38.64%,0
-Maryland,Cajun Roasted Fingerling Potatoes,Cajun Roasted Jicama and Fingerling Potatoes,Addition,No,Vegetable,No,Single,Control,3975,NA,31.5,NA,0.79%,0.00%,0
-Maryland,Cajun Roasted Fingerling Potatoes,Cajun Roasted Jicama and Fingerling Potatoes,Addition,No,Vegetable,Yes,Single,Chef Recommendation,4162,NA,33.25,NA,0.80%,0.81%,1
+Maryland,Garlic and Onion Roasted Rutabaga,Garlic and Onion Watercress Roasted Rutabaga,Addition,No,Vegetable,Yes,Aggregate,Ingredient Card,7635,NA,23,NA,0.0030,-0.0185,0
+Maryland,Garlic and Onion Roasted Rutabaga,Garlic and Onion Watercress Roasted Rutabaga,Addition,No,Vegetable,Yes,Aggregate,Control,3975,NA,12.2,NA,0.0031,0.0000,0
+Maryland,Cajun Roasted Fingerling Potatoes,Cajun Roasted Jicama and Fingerling Potatoes,Addition,No,Vegetable,No,Single,Ingredient Card,3524,NA,4.5,NA,0.0013,-0.8389,0
+Maryland,Cajun Roasted Fingerling Potatoes,Cajun Roasted Jicama and Fingerling Potatoes,Addition,No,Vegetable,Yes,Single,Substitution,4483,NA,21.8,NA,0.0049,-0.3864,0
+Maryland,Cajun Roasted Fingerling Potatoes,Cajun Roasted Jicama and Fingerling Potatoes,Addition,No,Vegetable,No,Single,Control,3975,NA,31.5,NA,0.0079,0.0000,0
+Maryland,Cajun Roasted Fingerling Potatoes,Cajun Roasted Jicama and Fingerling Potatoes,Addition,No,Vegetable,Yes,Single,Chef Recommendation,4162,NA,33.25,NA,0.0080,0.0081,1
 Maryland,Cajun Roasted Fingerling Potatoes,Cajun Roasted Jicama and Fingerling Potatoes,Addition,No,Vegetable,No,Single,Control,NA,NA,NA,NA,NA,NA,NA
-Maryland,Cajun Roasted Fingerling Potatoes,Cajun Roasted Jicama and Fingerling Potatoes,Addition,No,Vegetable,No,Single,Ingredient Card,4111,NA,16.5,NA,0.40%,-49.35%,0
+Maryland,Cajun Roasted Fingerling Potatoes,Cajun Roasted Jicama and Fingerling Potatoes,Addition,No,Vegetable,No,Single,Ingredient Card,4111,NA,16.5,NA,0.0040,-0.4935,0
 Maryland,Cajun Roasted Fingerling Potatoes,Cajun Roasted Jicama and Fingerling Potatoes,Addition,No,Vegetable,No,Single,Ingredient Card,NA,NA,NA,NA,NA,NA,NA
-Maryland,Cajun Roasted Fingerling Potatoes,Cajun Roasted Jicama and Fingerling Potatoes,Addition,No,Vegetable,Yes,Aggregate,Ingredient Card,7635,NA,21,NA,0.28%,-65.29%,0
-Maryland,Cajun Roasted Fingerling Potatoes,Cajun Roasted Jicama and Fingerling Potatoes,Addition,No,Vegetable,Yes,Aggregate,Control,3975,NA,31.5,NA,0.79%,0.00%,0
-Maryland,Roasted Beets and Spinach,Lentil Beets and Spinach,Addition,No,Legume,No,Single,Ingredient Card,3524,NA,24.9,NA,0.71%,-37.31%,0
-Maryland,Roasted Beets and Spinach,Lentil Beets and Spinach,Addition,No,Legume,Yes,Single,Substitution,4483,NA,29.5,NA,0.66%,-41.61%,0
-Maryland,Roasted Beets and Spinach,Lentil Beets and Spinach,Addition,No,Legume,No,Single,Control,3975,NA,44.8,NA,1.13%,0.00%,0
-Maryland,Roasted Beets and Spinach,Lentil Beets and Spinach,Addition,No,Legume,Yes,Single,Chef Recommendation,4162,NA,25.4,NA,0.61%,-45.85%,0
+Maryland,Cajun Roasted Fingerling Potatoes,Cajun Roasted Jicama and Fingerling Potatoes,Addition,No,Vegetable,Yes,Aggregate,Ingredient Card,7635,NA,21,NA,0.0028,-0.6529,0
+Maryland,Cajun Roasted Fingerling Potatoes,Cajun Roasted Jicama and Fingerling Potatoes,Addition,No,Vegetable,Yes,Aggregate,Control,3975,NA,31.5,NA,0.0079,0.0000,0
+Maryland,Roasted Beets and Spinach,Lentil Beets and Spinach,Addition,No,Legume,No,Single,Ingredient Card,3524,NA,24.9,NA,0.0071,-0.3731,0
+Maryland,Roasted Beets and Spinach,Lentil Beets and Spinach,Addition,No,Legume,Yes,Single,Substitution,4483,NA,29.5,NA,0.0066,-0.4161,0
+Maryland,Roasted Beets and Spinach,Lentil Beets and Spinach,Addition,No,Legume,No,Single,Control,3975,NA,44.8,NA,0.0113,0.0000,0
+Maryland,Roasted Beets and Spinach,Lentil Beets and Spinach,Addition,No,Legume,Yes,Single,Chef Recommendation,4162,NA,25.4,NA,0.0061,-0.4585,0
 Maryland,Roasted Beets and Spinach,Lentil Beets and Spinach,Addition,No,Legume,No,Single,Control,NA,NA,NA,NA,NA,NA,NA
-Maryland,Roasted Beets and Spinach,Lentil Beets and Spinach,Addition,No,Legume,No,Single,Ingredient Card,4111,NA,15.85,NA,0.39%,-65.79%,0
+Maryland,Roasted Beets and Spinach,Lentil Beets and Spinach,Addition,No,Legume,No,Single,Ingredient Card,4111,NA,15.85,NA,0.0039,-0.6579,0
 Maryland,Roasted Beets and Spinach,Lentil Beets and Spinach,Addition,No,Legume,No,Single,Ingredient Card,NA,NA,NA,NA,NA,NA,NA
-Maryland,Roasted Beets and Spinach,Lentil Beets and Spinach,Addition,No,Legume,Yes,Aggregate,Ingredient Card,7635,NA,40.75,NA,0.53%,-52.64%,0
-Maryland,Roasted Beets and Spinach,Lentil Beets and Spinach,Addition,No,Legume,Yes,Aggregate,Control,3975,NA,44.8,NA,1.13%,0.00%,0
+Maryland,Roasted Beets and Spinach,Lentil Beets and Spinach,Addition,No,Legume,Yes,Aggregate,Ingredient Card,7635,NA,40.75,NA,0.0053,-0.5264,0
+Maryland,Roasted Beets and Spinach,Lentil Beets and Spinach,Addition,No,Legume,Yes,Aggregate,Control,3975,NA,44.8,NA,0.0113,0.0000,0
